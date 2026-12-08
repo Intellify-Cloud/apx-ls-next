@@ -1,4 +1,4 @@
-﻿import { siteContent } from '../../lib/data'
+import { siteContent } from '../../lib/data'
 import { ReactNode } from 'react'
 import { Award, Shield, Users } from 'lucide-react'
 
@@ -15,10 +15,10 @@ export default function BenefitsSection() {
     <section className="py-20 md:py-24 lg:py-32 bg-white">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-center mb-4">
-          <span className="label-caps text-secondary font-semibold">THE FOUNDATION</span>
+          <span className="label-caps text-secondary font-semibold">{benefitsSection.sectionTitle}</span>
         </div>
 
-        <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,26,55)] text-center tracking-tight mb-10 md:mb-12 max-w-[850px] mx-auto">
+        <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,42,73)] text-center tracking-tight mb-10 md:mb-12 max-w-[850px] mx-auto">
           {benefitsSection.headline}
         </h2>
 
@@ -26,15 +26,15 @@ export default function BenefitsSection() {
           {benefitsSection.items.map((item, index) => (
             <div
               key={index}
-              className="flex aspect-[1.618/1] flex-col items-center justify-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,26,55,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
+              className="flex aspect-[1.618/1] flex-col items-center justify-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,42,73,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
             >
               <div className="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center text-orange-600 mb-3 shrink-0">
-                {iconMap[item.title === 'Proven Results' ? 'Award' : item.title === 'Tailored Approach' ? 'Shield' : 'Users']}
+                {iconMap[item.icon]}
               </div>
-              <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-1">
+              <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-1">
                 {item.title}
               </h3>
-              <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,26,55,0.7)]">
+              <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,42,73,0.7)]">
                 {item.description}
               </p>
             </div>

@@ -15,7 +15,7 @@ export default function ScrollingMotivationsSection() {
 
   return (
     <section 
-      className="h-[68.5px] flex items-center bg-[#0c1a37] border-y border-white/[0.06] overflow-hidden cursor-pointer" 
+      className="h-[68.5px] flex items-center bg-[#0c2a49] border-y border-white/[0.06] overflow-hidden cursor-pointer" 
       onClick={handleScroll}
     >
       <div className="w-full">
@@ -27,7 +27,7 @@ export default function ScrollingMotivationsSection() {
                   {keyword}
                 </span>
                 {index < duplicatedMotivations.length - 1 && (
-                  <span className="text-[#ed5c2c]/40 mx-[9px]">•</span>
+                  <span className="text-[#f78d1e]/40 mx-[9px]">•</span>
                 )}
               </React.Fragment>
             ))}

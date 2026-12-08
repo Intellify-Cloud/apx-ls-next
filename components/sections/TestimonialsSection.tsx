@@ -5,9 +5,9 @@ import { siteContent } from '../../lib/data'
 const renderIcon = (iconName: string) => {
   switch (iconName) {
     case 'MessageSquare':
-      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[#ed5c2c]" />
+      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[#f78d1e]" />
     default:
-      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[#ed5c2c]" />
+      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[#f78d1e]" />
   }
 }
 
@@ -29,16 +29,16 @@ export default function TestimonialsSection() {
       {/* Slow scroll animated gradient overlay */}
       <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
         <div className="absolute inset-0 animate-pulse-slow opacity-30" style={{
-          background: 'radial-gradient(circle at 50% 50%, rgba(237,92,44,0.1) 0%, transparent 50%)',
+          background: 'radial-gradient(circle at 50% 50%, rgba(247,141,30,0.1) 0%, transparent 50%)',
           backgroundSize: '100% 100%'
         }} />
         <div className="absolute inset-0 animate-float opacity-40" style={{
-          background: 'linear-gradient(45deg, transparent 40%, rgba(237,92,44,0.05) 50%, transparent 60%)',
+          background: 'linear-gradient(45deg, transparent 40%, rgba(247,141,30,0.05) 50%, transparent 60%)',
           backgroundSize: '300% 300%'
         }} />
       </div>
       {/* Dark overlay */}
-      <div className="absolute inset-0 bg-[rgba(10,10,15,0.6)]" />
+      <div className="absolute inset-0 bg-[rgba(8,31,55,0.6)]" />
 
       <div className="relative py-[120px] max-w-[1200px] mx-auto px-6 lg:px-12 z-10">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px pointer-events-none" style={{ background: 'linear-gradient(to right, transparent, var(--secondary), transparent)', opacity: 0.2 }} aria-hidden="true" />
@@ -64,10 +64,10 @@ export default function TestimonialsSection() {
             <div
               key={index}
               className="group -translate-y-1 p-6 rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 cursor-default"
-              style={{ background: 'rgba(18,33,49,0.5)', backdropFilter: 'blur(8px)' }}
+              style={{ background: 'rgba(18,54,91,0.5)', backdropFilter: 'blur(8px)' }}
             >
               {/* Icon */}
-              <div className="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center text-[#ed5c2c] mb-6 transition-colors duration-300 group-hover:bg-secondary/20">
+              <div className="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center text-[#f78d1e] mb-6 transition-colors duration-300 group-hover:bg-secondary/20">
                 {renderIcon(testimonial.icon)}
               </div>
 
@@ -81,7 +81,7 @@ export default function TestimonialsSection() {
                 <p className="font-display text-xl font-bold text-white uppercase tracking-tight mb-1">
                   {testimonial.name}
                 </p>
-                <p className="text-[#ed5c2c] text-xs font-semibold uppercase tracking-wider">
+                <p className="text-[#f78d1e] text-xs font-semibold uppercase tracking-wider">
                   {testimonial.company}
                 </p>
               </div>

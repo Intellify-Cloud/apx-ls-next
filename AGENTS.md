@@ -90,25 +90,24 @@ All hero section copy is centralized in `lib/data.ts` under the `hero` key:
 - `ctaText`: Primary CTA button text
 
 ### Home Page Sections (app/page.tsx order)
-1. HeroSection
+Story arc: promise → proof → problem → self-diagnosis → guide → offer → plan → success → proof → call to action.
+1. HeroSection - "Lead with Clarity. Lead with Confidence." + primary/secondary CTA
 2. ScrollingMotivationsSection
-3. ThreePlainCardsSection (Value Stack)
-4. ProblemSection - "High performers don't always become great leaders..."
-5. BenefitsSection - "More than coaching. It's the foundation for lasting leadership."
-6. GuideSection - "Trusted by leaders when performance and people matter."
-7. MethodologySection - "We don't use a one-size-fits-all approach..."
-8. SuccessOutcomesSection - "Imagine walking into every meeting with clarity..."
-9. PrimaryCTASection - "Schedule a Free Discovery Call"
-10. ProblemPullQuoteSection
-11. ThreeRowTTextM3CardsBText
-12. ServicesSection
-13. TeamSection
-14. ScarfSection
-15. ClientsSection
-16. TestimonialsSection
-17. ProcessSection
-18. TwoColumnLeft1ImageRight
-19. ContactFormSection
+3. ClientsSection - early social proof ("Trusted by")
+4. ProblemPullQuoteSection - the challenge (copy in `problemSection`)
+5. FiveSignsSection - "5 signs your leadership team needs coaching" (from the lead magnet PDF)
+6. GuideSection - "You don't have to figure out the next step alone." + stats + accreditations
+7. BenefitsSection - "Why Apex"
+8. ServicesSection - "How we help you grow"
+9. ProcessSection - "How it works" (3 steps, anchor `#process`)
+10. TwoColumnLeft1ImageRight (Transformation Through Action)
+11. SuccessOutcomesSection - outcome picture + featured client quote
+12. TestimonialsCompactSection
+13. PrimaryCTASection - "The cost of waiting is higher than the cost of starting."
+14. TeamCompactSection
+15. ContactFormSection
+
+Primary CTA everywhere: "Book a Free Discovery Call" → `/contact`.
 
 ### Animation Settings
 - Scroll animations: 70s duration for smooth, deliberate movement

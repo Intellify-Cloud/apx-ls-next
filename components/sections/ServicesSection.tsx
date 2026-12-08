@@ -29,7 +29,7 @@ export default function ServicesSection() {
       {/* Ambient orb */}
       <div
         className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse, rgba(237,92,44,0.03) 0%, transparent 70%)', filter: 'blur(60px)' }}
+        style={{ background: 'radial-gradient(ellipse, rgba(247,141,30,0.03) 0%, transparent 70%)', filter: 'blur(60px)' }}
         aria-hidden="true"
       />
 
@@ -52,7 +52,7 @@ export default function ServicesSection() {
              <div
                key={index}
                className="group -translate-y-1 p-6 rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 cursor-default"
-               style={{ background: 'rgba(18,33,49,0.5)', backdropFilter: 'blur(8px)' }}
+               style={{ background: 'rgba(18,54,91,0.5)', backdropFilter: 'blur(8px)' }}
              >
                 {/* Icon */}
                 <div className="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary mb-6 transition-colors duration-300 group-hover:bg-secondary/20">

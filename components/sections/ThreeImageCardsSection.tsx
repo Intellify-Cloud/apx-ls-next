@@ -5,12 +5,12 @@ export default function ThreeImageCardsSection() {
   const { about } = siteContent
 
   return (
-    <section id="about" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#051424] relative overflow-hidden">
+    <section id="about" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#0c2a49] relative overflow-hidden">
       <div className="max-w-[1280px] mx-auto px-6 lg:px-12">
         {about?.title && (
           <div className="text-center mb-[64px]">
             {/* Applying WHO WE ARE element styling */}
-            <span className="font-semibold text-[14px] leading-[14px] text-[#ed5c2c] tracking-widest uppercase mb-[24px] block">
+            <span className="font-semibold text-[14px] leading-[14px] text-[#f78d1e] tracking-widest uppercase mb-[24px] block">
               {about.title}
             </span>
 {about?.["top-text"] && (
@@ -41,7 +41,7 @@ export default function ThreeImageCardsSection() {
             </div>
             <div className="flex items-center gap-[16px] w-full">
               <div className="flex-shrink-0">
-                <div className="w-[48px] h-[48px] rounded-[12px] bg-[#ed5c2c]/20 flex items-center justify-center text-[#ed5c2c] font-mono text-[24px] font-[700]">
+                <div className="w-[48px] h-[48px] rounded-[12px] bg-[#f78d1e]/20 flex items-center justify-center text-[#f78d1e] font-mono text-[24px] font-[700]">
                   01
                 </div>
               </div>
@@ -71,7 +71,7 @@ export default function ThreeImageCardsSection() {
             </div>
             <div className="flex items-center gap-[16px] w-full">
               <div className="flex-shrink-0">
-                <div className="w-[48px] h-[48px] rounded-[12px] bg-[#ed5c2c]/20 flex items-center justify-center text-[#ed5c2c] font-mono text-[24px] font-[700]">
+                <div className="w-[48px] h-[48px] rounded-[12px] bg-[#f78d1e]/20 flex items-center justify-center text-[#f78d1e] font-mono text-[24px] font-[700]">
                   02
                 </div>
               </div>
@@ -101,7 +101,7 @@ export default function ThreeImageCardsSection() {
             </div>
             <div className="flex items-center gap-[16px] w-full">
               <div className="flex-shrink-0">
-                <div className="w-[48px] h-[48px] rounded-[12px] bg-[#ed5c2c]/20 flex items-center justify-center text-[#ed5c2c] font-mono text-[24px] font-[700]">
+                <div className="w-[48px] h-[48px] rounded-[12px] bg-[#f78d1e]/20 flex items-center justify-center text-[#f78d1e] font-mono text-[24px] font-[700]">
                   03
                 </div>
               </div>

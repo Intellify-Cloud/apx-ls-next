@@ -93,8 +93,8 @@ const methodology = [
 
 export default function ServicesPage() {
   return (
-    <main className="bg-[#051424] pt-20">
-      <section className="py-20 md:py-24 lg:py-32 bg-[#051424]">
+    <main className="bg-[#0c2a49] pt-20">
+      <section className="py-20 md:py-24 lg:py-32 bg-[#0c2a49]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-12 text-center">
           <div className="flex items-center justify-center mb-4">
             <span className="label-caps text-secondary font-semibold">Our Services</span>
@@ -118,31 +118,31 @@ export default function ServicesPage() {
             return (
               <article
                 key={service.title}
-                className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-6 lg:gap-8 -translate-y-1 p-6 md:p-8 bg-white border border-[rgba(12,26,55,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
+                className="grid grid-cols-1 lg:grid-cols-[280px_1fr] gap-6 lg:gap-8 -translate-y-1 p-6 md:p-8 bg-white border border-[rgba(12,42,73,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
               >
                 <div>
                   <div className="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center text-orange-600 mb-5">
                     <Icon className="w-6 h-6" strokeWidth={1.5} />
                   </div>
-                  <h2 className="font-display text-2xl md:text-3xl font-bold text-[rgb(12,26,55)] tracking-tight">
+                  <h2 className="font-display text-2xl md:text-3xl font-bold text-[rgb(12,42,73)] tracking-tight">
                     {service.title}
                   </h2>
                 </div>
 
                 <div>
-                  <p className="font-inter text-[16px] leading-[26px] text-[rgb(12,26,55)] font-medium mb-4">
+                  <p className="font-inter text-[16px] leading-[26px] text-[rgb(12,42,73)] font-medium mb-4">
                     {service.intro}
                   </p>
-                  <p className="font-inter text-[16px] leading-[26px] text-[rgba(12,26,55,0.7)] mb-6">
+                  <p className="font-inter text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] mb-6">
                     {service.body}
                   </p>
 
-                  <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-3">
+                  <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-3">
                     This is for you if:
                   </h3>
                   <ul className="space-y-3 mb-6">
                     {service.fit.map((item) => (
-                      <li key={item} className="flex gap-3 font-inter text-[16px] leading-[26px] text-[rgba(12,26,55,0.7)]">
+                      <li key={item} className="flex gap-3 font-inter text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)]">
                         <span className="mt-2 h-2 w-2 rounded-full bg-secondary shrink-0" />
                         <span>{item}</span>
                       </li>
@@ -168,11 +168,11 @@ export default function ServicesPage() {
             <span className="label-caps text-secondary font-semibold">How We Work</span>
           </div>
 
-          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,26,55)] text-center tracking-tight mb-4 max-w-[850px] mx-auto">
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,42,73)] text-center tracking-tight mb-4 max-w-[850px] mx-auto">
             We don't use a one-size-fits-all approach.
           </h2>
 
-          <p className="text-[16px] leading-[26px] text-[rgba(12,26,55,0.7)] text-center max-w-[850px] mx-auto mb-12">
+          <p className="text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] text-center max-w-[850px] mx-auto mb-12">
             Every engagement begins with a conversation about what you need, who you are, and what success looks like for you. From there, we draw on a range of tools and frameworks, always choosing what serves the goal rather than what's easiest to deliver.
           </p>
 
@@ -180,13 +180,13 @@ export default function ServicesPage() {
             {methodology.map((item) => (
               <div
                 key={item.title}
-                className="flex flex-col items-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,26,55,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
+                className="flex flex-col items-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,42,73,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
               >
                 <BookMarked className="w-6 h-6 text-orange-600 mb-4" strokeWidth={1.5} />
-                <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-1">
+                <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-1">
                   {item.title}
                 </h3>
-                <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,26,55,0.7)]">
+                <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,42,73,0.7)]">
                   {item.description}
                 </p>
               </div>
@@ -195,7 +195,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-24 lg:py-32 bg-[#051424] text-center">
+      <section className="py-20 md:py-24 lg:py-32 bg-[#0c2a49] text-center">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-on-surface tracking-tight mb-8 max-w-[850px] mx-auto">
             Ready to choose the right support for your leaders?

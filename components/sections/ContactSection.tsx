@@ -4,15 +4,15 @@ export default function ContactSection() {
   const { homeContact } = siteContent
 
   return (
-    <section id="contact" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#051424] relative overflow-hidden">
+    <section id="contact" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#0c2a49] relative overflow-hidden">
       <div
         className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px pointer-events-none"
-        style={{ background: 'linear-gradient(to right, transparent, rgba(237,92,44,0.2), transparent)' }}
+        style={{ background: 'linear-gradient(to right, transparent, rgba(247,141,30,0.2), transparent)' }}
         aria-hidden="true"
       />
 
       <div className="max-w-[800px] mx-auto px-6 lg:px-12 text-center">
-        <span className="font-mono text-xs text-[#ed5c2c] tracking-widest uppercase mb-[24px] block">{homeContact.label}</span>
+        <span className="font-mono text-xs text-[#f78d1e] tracking-widest uppercase mb-[24px] block">{homeContact.label}</span>
         <h2 className="font-heading text-3xl md:text-4xl font-bold text-white tracking-tight mb-[24px]">
           {homeContact.title}
         </h2>
@@ -23,7 +23,7 @@ export default function ContactSection() {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-[32px]">
           <a
             href="/contact"
-            className="inline-flex items-center px-[40px] py-[16px] bg-[#ed5c2c] text-[#051424] text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-[#dd5128] hover:shadow-[#ed5c2c]/50 relative z-10"
+            className="inline-flex items-center px-[40px] py-[16px] bg-[#f78d1e] text-[#0c2a49] text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-[#e07b12] hover:shadow-[#f78d1e]/50 relative z-10"
           >
             Contact Us
           </a>

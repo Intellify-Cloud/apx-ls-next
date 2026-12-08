@@ -17,13 +17,13 @@ export interface ThreeRowTTextM3CardsBTextProps {
 const renderIcon = (iconName: string) => {
   switch (iconName) {
     case 'Award':
-      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
     case 'Building2':
-      return <Building2 className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <Building2 className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
     case 'MessageSquare':
-      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
     default:
-      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
   }
 }
 
@@ -38,7 +38,7 @@ export function ThreeRowTTextM3CardsBText({
   const isDark = tone === 'dark'
 
   return (
-    <section className={`w-full ${isDark ? 'bg-[#051424]' : 'bg-[#ffffff]'}`}>
+    <section className={`w-full ${isDark ? 'bg-[#0c2a49]' : 'bg-[#ffffff]'}`}>
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12 py-20 text-center">
         
         {/* Section label */}
@@ -47,12 +47,12 @@ export function ThreeRowTTextM3CardsBText({
         </div>
 
         {/* Heading */}
-        <h2 className={`font-display text-3xl md:text-4xl lg:text-5xl font-bold text-center tracking-tight mb-4 max-w-[850px] mx-auto ${isDark ? 'text-on-surface' : 'text-[rgb(12,26,55)]'}`}>
+        <h2 className={`font-display text-3xl md:text-4xl lg:text-5xl font-bold text-center tracking-tight mb-4 max-w-[850px] mx-auto ${isDark ? 'text-on-surface' : 'text-[rgb(12,42,73)]'}`}>
           {heading}
         </h2>
 
         {/* Body paragraph */}
-        <p className={`font-normal text-[16px] leading-[26px] mb-14 max-w-[850px] mx-auto ${isDark ? 'text-on-surface-variant' : 'text-[rgba(12,26,55,0.7)]'}`}>
+        <p className={`font-normal text-[16px] leading-[26px] mb-14 max-w-[850px] mx-auto ${isDark ? 'text-on-surface-variant' : 'text-[rgba(12,42,73,0.7)]'}`}>
           {bodyText}
         </p>
 
@@ -61,15 +61,15 @@ export function ThreeRowTTextM3CardsBText({
           {items.map((item, index) => (
             <div
               key={index}
-              className="group flex flex-col items-center gap-4 -translate-y-1 p-6 rounded-lg border border-[rgba(12,26,55,0.12)] shadow-lg transition-colors duration-300 hover:border-secondary/35 cursor-default bg-[#f1f5f9]"
+              className="group flex flex-col items-center gap-4 -translate-y-1 p-6 rounded-lg border border-[rgba(12,42,73,0.12)] shadow-lg transition-colors duration-300 hover:border-secondary/35 cursor-default bg-[#f1f5f9]"
             >
               <div className="w-14 h-14 rounded-2xl bg-[linear-gradient(to_bottom_right,rgba(221,224,229),#ede5e4)] flex items-center justify-center">
                 {renderIcon(item.icon)}
               </div>
-              <div className="font-bold text-[42px] leading-[42px] text-[rgb(12,26,55)]">
+              <div className="font-bold text-[42px] leading-[42px] text-[rgb(12,42,73)]">
                 {item.number}
               </div>
-              <div className="font-medium text-[14px] leading-[21px] text-[rgba(12,26,55,0.7)]">
+              <div className="font-medium text-[14px] leading-[21px] text-[rgba(12,42,73,0.7)]">
                 {item.label}
               </div>
             </div>
@@ -77,7 +77,7 @@ export function ThreeRowTTextM3CardsBText({
         </div>
 
         {/* Closing paragraph */}
-        <p className={`font-normal text-[16px] leading-[26px] max-w-[850px] mx-auto ${isDark ? 'text-on-surface-variant' : 'text-[rgba(12,26,55,0.7)]'}`}>
+        <p className={`font-normal text-[16px] leading-[26px] max-w-[850px] mx-auto ${isDark ? 'text-on-surface-variant' : 'text-[rgba(12,42,73,0.7)]'}`}>
           {closingText}
         </p>
       </div>

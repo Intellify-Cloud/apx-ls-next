@@ -5,7 +5,7 @@ export default function ProcessSection() {
   const { process } = siteContent
 
   return (
-    <section id="process" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#051424] relative overflow-hidden">
+    <section id="process" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#0c2a49] relative overflow-hidden">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
         
         {/* Section label */}
@@ -29,7 +29,7 @@ export default function ProcessSection() {
             <div
               key={index}
               className="group relative aspect-[1.618/1] -translate-y-1 rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 overflow-hidden"
-              style={{ background: 'rgba(18,33,49,0.5)' }}
+              style={{ background: 'rgba(18,54,91,0.5)' }}
             >
               {/* Background Image with overlay */}
               <div className="absolute inset-0">
@@ -39,7 +39,7 @@ export default function ProcessSection() {
                   fill
                   className="object-cover opacity-30 transition-opacity duration-300 group-hover:opacity-40"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[rgba(18,33,49,0.95)] via-[rgba(18,33,49,0.7)] to-[rgba(18,33,49,0.4)]" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[rgba(18,54,91,0.95)] via-[rgba(18,54,91,0.7)] to-[rgba(18,54,91,0.4)]" />
               </div>
 
               {/* Content - positioned on top */}

@@ -5,42 +5,101 @@ hero:
   title: "Apex Leadership Specialists"
   subtitle: "Unlocking potential through people development"
   headline: "Lead with Clarity. Lead with Confidence."
-  subline: "Executive coaching, facilitated learning, and people development for leaders who want to perform at their best."
-  ctaText: "Schedule a Free Call"
+  subline: "Coaching and team development that helps your leaders understand themselves, connect with their people, and perform at their best when it matters most."
+  ctaText: "Book a Free Discovery Call"
   ctaLink: "/contact"
+  ctaNote: "Free 30-minute call · No obligation"
+  secondaryCtaText: "See how it works"
+  secondaryCtaLink: "#process"
 
 problemSection:
-  headline: "High performers don't always become great leaders. And that gap can cost organisations dearly."
+  sectionTitle: "THE CHALLENGE"
+  headline: "Most leadership teams don't struggle for lack of talent. They struggle for lack of self-awareness."
   description:
-    - "You have talented people. But talent alone doesn't build great teams."
-    - "When leaders lack self-awareness, teams fracture, cultures stagnate, and your best people leave. You feel the pressure, but it can be hard to know where to start."
-    - "It doesn't have to be this way. Great leadership can be developed with the right guidance."
+    - "When leaders don't understand their own patterns (how they respond under pressure, how they come across to others, what drives their decisions) it creates friction."
+    - "Teams fragment. High performers disengage. And the organisation pays the price."
+    - "The good news? These patterns can be changed. But first, they need to be recognised."
+
+fiveSigns:
+  sectionTitle: "DOES THIS SOUND FAMILIAR?"
+  headline: "5 signs your leadership team needs coaching"
+  description: "If you recognise even one of these, you're not alone, and there's a practical way forward."
+  signs:
+    - number: "01"
+      title: "Communication keeps breaking down"
+      looksLike: "People leave meetings with different interpretations of what was decided. Feedback is avoided, or lands badly."
+      howWeHelp: "A facilitated session that gives your team a shared language for how each person communicates and why."
+    - number: "02"
+      title: "Your best people are disengaging"
+      looksLike: "Strong performers go quiet. Enthusiasm has been replaced by compliance. The work gets done, but not the best thinking."
+      howWeHelp: "Structured coaching conversations that help high performers feel seen, challenged, and growing again."
+    - number: "03"
+      title: "Conflict is everywhere, or completely absent"
+      looksLike: "Constant tension and derailed meetings. Or everyone nods, nothing is challenged, and decisions go untested."
+      howWeHelp: "Facilitated work to build psychological safety and healthy team norms for debate and commitment."
+    - number: "04"
+      title: "Leaders react instead of respond"
+      looksLike: "Decisions made in the heat of the moment. Strong leaders become unpredictable, or shut down, under pressure."
+      howWeHelp: "Brain-based resilience coaching that gives leaders practical tools to stay steady when it matters most."
+    - number: "05"
+      title: "There's no clear plan for who leads next"
+      looksLike: "The business depends on one or two key people, and promising talent isn't being developed toward leadership."
+      howWeHelp: "An intentional people development strategy to grow your future leaders and plan for succession."
+  ctaText: "Recognise your team? Let's talk"
 
 benefitsSection:
+  sectionTitle: "WHY APEX"
   headline: "More than coaching. It's the foundation for lasting leadership."
   items:
-    - title: "Proven Results"
-      description: "Leaders gain clarity, confidence, and the tools to drive meaningful change in their teams."
-    - title: "Tailored Approach"
-      description: "Every engagement is personalised — matched to your leader's style, context, and goals."
-    - title: "Trusted Expertise"
-      description: "A curated cohort of Southern Africa's top coaches, with decades of real-world experience."
+    - icon: "Users"
+      title: "The Right Coach for You"
+      description: "Coaching works best with the right chemistry. We match you with a coach who fits your style, context and goals."
+    - icon: "Shield"
+      title: "Evidence-Based Tools"
+      description: "Brain-based coaching, the 5 Lens Enneagram and SCARF give insight that goes beyond surface behaviour."
+    - icon: "Award"
+      title: "Accredited Expertise"
+      description: "Comensa-accredited coaches, NeuroLeadership Institute training and registered psychologists in our cohort."
 
 guideSection:
-  headline: "Trusted by leaders when performance and people matter."
-  description: "We understand what's at stake. Leadership development isn't a nice-to-have; it's the difference between teams that thrive and teams that just survive. That's why we combine expert coaching, evidence-based methodologies, and deep organisational experience to help your leaders grow with confidence. For years, we've worked with individuals and organisations across Southern Africa. From high-growth businesses to established institutions, helping people reach their true potential."
+  sectionTitle: "YOUR GUIDE"
+  headline: "You don't have to figure out the next step alone."
+  paragraphs:
+    - "We know what's at stake. Leadership development isn't a nice-to-have. It's the difference between teams that thrive and teams that just survive."
+    - "Apex Leadership Specialists is a people development consultancy that works with individuals and teams to help them understand and achieve their true potential. We combine expert coaching, evidence-based tools and real organisational experience to help your leaders grow with clarity and confidence."
+
+process:
+  sectionTitle: "HOW IT WORKS"
+  title: "Three simple steps to stronger leadership"
+  subtitle: "Getting started is easy, and the first conversation is on us."
+  steps:
+    - number: "01"
+      title: "Book a discovery call"
+      description: "A free, no-obligation 30-minute conversation about where you are, what you're facing, and what success would look like for you."
+    - number: "02"
+      title: "Get your tailored plan"
+      description: "We match you with the right coach and recommend the right mix of coaching, workshops and tools, like the 5 Lens Enneagram, for your goals."
+    - number: "03"
+      title: "Grow with support"
+      description: "Through regular sessions, practical tools and real accountability, new insight becomes new habits, and lasting change."
 
 methodologySection:
   headline: "We don't use a one-size-fits-all approach."
   description: "Every engagement begins with a conversation about what you need, who you are, and what success looks like for you. From there, we draw on a range of tools and frameworks, always choosing what serves the goal rather than what's easiest to deliver."
 
 successOutcomes:
+  sectionTitle: "WHAT SUCCESS LOOKS LIKE"
   headline: "Imagine walking into every meeting with clarity about who you are as a leader and how to bring the best out of your people."
   description: "With the right coach supporting you, you'll grow in self-awareness, build a team that trusts, and create a culture where performance and wellbeing go hand in hand."
+  quote: "As a result of Craig's coaching, I successfully stepped into my senior leadership role … and most importantly, I now genuinely feel that I belong in leadership."
+  quoteAuthor: "Senior leader, Yumbi"
 
 primaryCTA:
-  headline: "Schedule a Free Discovery Call"
-  buttonText: "Schedule a Free Discovery Call"
+  sectionTitle: "TAKE THE FIRST STEP"
+  headline: "The cost of waiting is higher than the cost of starting."
+  description: "Every month a leadership gap goes unaddressed, your best people feel it. Book a free 30-minute discovery call and let's talk about where you are and what might help."
+  buttonText: "Book a Free Discovery Call"
+  note: "No obligation. Just a conversation."
 
 valueStack:
   title: "OUR VALUE STACK"
@@ -58,8 +117,8 @@ valueStack:
 
 services:
   sectionTitle: "SERVICES"
-  title: "What we do, and how we do it."
-  subtitle: "Integrated solutions designed to elevate individuals, teams, and organisations."
+  title: "How we help you grow"
+  subtitle: "Whether it's one leader or a whole leadership team, we meet you where you are and build from there."
   items:
     - title: "Leadership & Resilience Coaching"
       description: "One-on-one and group coaching to build leadership skills, enhance performance, and improve team effectiveness."

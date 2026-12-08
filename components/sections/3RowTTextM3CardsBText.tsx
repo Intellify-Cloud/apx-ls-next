@@ -16,13 +16,13 @@ export interface ThreeRowTTextM3CardsBTextProps {
 const renderIcon = (iconName: string) => {
   switch (iconName) {
     case 'Award':
-      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
     case 'Building2':
-      return <Building2 className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <Building2 className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
     case 'MessageSquare':
-      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <MessageSquare className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
     default:
-      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,26,55)]" />
+      return <Award className="w-6 h-6 stroke-[1.5] text-[rgb(12,42,73)]" />
   }
 }
 
@@ -44,13 +44,13 @@ export function ThreeRowTTextM3CardsBText({
          </div>
 
          {/* Heading */}
-         <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,26,55)] text-center tracking-tight mb-4 max-w-2xl mx-auto">
+         <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,42,73)] text-center tracking-tight mb-4 max-w-2xl mx-auto">
            {heading}
          </h2>
 
         {/* Top text */}
         {topText && (
-          <p className="font-normal text-[16px] leading-[26px] text-[rgba(12,26,55,0.8)] mb-14 max-w-3xl mx-auto">
+          <p className="font-normal text-[16px] leading-[26px] text-[rgba(12,42,73,0.8)] mb-14 max-w-3xl mx-auto">
             {topText}
           </p>
         )}
@@ -60,15 +60,15 @@ export function ThreeRowTTextM3CardsBText({
           {items.map((item, index) => (
             <div
               key={index}
-              className="group flex flex-col items-center gap-4 -translate-y-1 p-8 rounded-lg border border-[rgba(12,26,55,0.12)] shadow-lg transition-colors duration-300 hover:border-secondary/35 cursor-default bg-[#f1f5f9]"
+              className="group flex flex-col items-center gap-4 -translate-y-1 p-8 rounded-lg border border-[rgba(12,42,73,0.12)] shadow-lg transition-colors duration-300 hover:border-secondary/35 cursor-default bg-[#f1f5f9]"
             >
               <div className="w-14 h-14 rounded-2xl bg-[linear-gradient(to_bottom_right,rgba(221,224,229),#ede5e4)] flex items-center justify-center">
                 {renderIcon(item.icon)}
               </div>
-              <div className="font-bold text-[42px] leading-[42px] text-[rgb(12,26,55)]">
+              <div className="font-bold text-[42px] leading-[42px] text-[rgb(12,42,73)]">
                 {item.number}
               </div>
-              <div className="font-medium text-[14px] leading-[21px] text-[rgba(12,26,55,0.7)]">
+              <div className="font-medium text-[14px] leading-[21px] text-[rgba(12,42,73,0.7)]">
                 {item.label}
               </div>
             </div>
@@ -77,7 +77,7 @@ export function ThreeRowTTextM3CardsBText({
 
         {/* Bottom text */}
         {bottomText && (
-          <p className="font-normal text-[16px] leading-[26px] text-[rgba(12,26,55,0.7)] max-w-2xl mx-auto">
+          <p className="font-normal text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] max-w-2xl mx-auto">
             {bottomText}
           </p>
         )}

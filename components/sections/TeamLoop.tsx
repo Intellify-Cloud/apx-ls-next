@@ -102,7 +102,7 @@ export function TeamLoop({
                     </span>
                   </div>
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#051424]/80 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0c2a49]/80 to-transparent"></div>
               </div>
 
               {/* Card Content */}

@@ -63,12 +63,12 @@ export default function Footer() {
           {/* Column 1: Brand */}
           <div className="flex flex-col items-center justify-center text-center">
             <Image
-              src="/assets/logo/als-footer-logo.png"
+              src="/assets/logo/brand/als-landscape-white-alpenglow.png"
               alt="Apex Leadership Specialists"
-              width={160}
-              height={48}
-              style={{ width: 'auto', height: 'auto' }}
-              className="object-contain mb-6 brightness-0 invert opacity-70"
+              width={800}
+              height={253}
+              style={{ width: '220px', height: 'auto' }}
+              className="object-contain mb-6"
             />
              <p className="text-on-surface-variant/70 text-sm leading-relaxed">
                People development consultancy helping individuals and teams achieve their true potential.

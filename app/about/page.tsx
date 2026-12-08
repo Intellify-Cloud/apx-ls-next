@@ -1,21 +1,23 @@
 import type { Metadata } from 'next'
-import ThreeRowTTextM3CardsBText from '../../components/sections/ThreeRowTTextM3CardsBText'
-import MethodologySection from '../../components/sections/MethodologySection'
-import TestimonialsSection from '../../components/sections/TestimonialsSection'
+import AboutIntro from '../../components/sections/about/AboutIntro'
+import Approach from '../../components/sections/about/Approach'
+import ClientStories from '../../components/sections/about/ClientStories'
+import PrimaryCTASection from '../../components/sections/PrimaryCTASection'
 
 export const metadata: Metadata = {
   title: {
     absolute: 'About Apex Leadership Specialists | People Development Consultancy South Africa',
   },
-  description: 'Learn about Apex Leadership Specialists, a South African people development consultancy offering executive coaching, leadership development, and facilitated learning.',
+  description: 'Apex Leadership Specialists is a South African people development consultancy helping individuals and teams understand and achieve their true potential through coaching and facilitated learning.',
 }
 
 export default function AboutPage() {
   return (
-    <main className="bg-[#051424] pt-20">
-      <ThreeRowTTextM3CardsBText tone="dark" />
-      <MethodologySection />
-      <TestimonialsSection />
-    </main>
+    <>
+      <AboutIntro />
+      <Approach />
+      <ClientStories />
+      <PrimaryCTASection />
+    </>
   )
 }

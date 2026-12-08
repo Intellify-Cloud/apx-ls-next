@@ -54,14 +54,14 @@ export default function CeliaSenekalPage() {
             className="object-cover"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#051424] via-[#051424]/95 to-[#051424]/40" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#051424] via-transparent to-[#051424]/50" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0c2a49] via-[#0c2a49]/95 to-[#0c2a49]/40" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0c2a49] via-transparent to-[#0c2a49]/50" />
         </div>
 
         {/* Ambient accent */}
         <div
           className="absolute top-1/3 right-1/4 w-[400px] h-[400px] rounded-full pointer-events-none"
-          style={{ background: 'radial-gradient(ellipse, rgba(237,92,44,0.06) 0%, transparent 70%)', filter: 'blur(40px)' }}
+          style={{ background: 'radial-gradient(ellipse, rgba(247,141,30,0.06) 0%, transparent 70%)', filter: 'blur(40px)' }}
           aria-hidden="true"
         />
 
@@ -72,7 +72,7 @@ export default function CeliaSenekalPage() {
               {celia.name}
             </h1>
 
-            <p className="text-[#ed5c2c] text-lg font-semibold mb-6 font-mono tracking-wide uppercase">
+            <p className="text-[#f78d1e] text-lg font-semibold mb-6 font-mono tracking-wide uppercase">
               Executive Coach
             </p>
 
@@ -83,13 +83,13 @@ export default function CeliaSenekalPage() {
             <div className="flex flex-col sm:flex-row gap-4 mb-10">
               <Link
                 href="/contact?coach=celia-senekal"
-                className="inline-flex items-center justify-center px-8 py-4 bg-[#ed5c2c] text-[#051424] text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-[#dd5128] hover:shadow-[0_0_30px_rgba(237,92,44,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ed5c2c]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#051424]"
+                className="inline-flex items-center justify-center px-8 py-4 bg-[#f78d1e] text-[#0c2a49] text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-[#e07b12] hover:shadow-[0_0_30px_rgba(247,141,30,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f78d1e]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c2a49]"
               >
                 Book a Session
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center px-8 py-4 border border-white/20 text-white text-[16px] leading-[24px] font-medium rounded-[12px] transition-all duration-200 hover:bg-white/5 hover:border-white/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ed5c2c]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#051424]"
+                className="inline-flex items-center justify-center px-8 py-4 border border-white/20 text-white text-[16px] leading-[24px] font-medium rounded-[12px] transition-all duration-200 hover:bg-white/5 hover:border-white/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f78d1e]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c2a49]"
               >
                 Get in Touch
               </Link>
@@ -98,7 +98,7 @@ export default function CeliaSenekalPage() {
             {/* Back link */}
             <Link
               href="/#team"
-              className="inline-flex items-center gap-2 text-zinc-400 hover:text-[#ed5c2c] transition-colors font-mono text-xs uppercase tracking-wider group"
+              className="inline-flex items-center gap-2 text-zinc-400 hover:text-[#f78d1e] transition-colors font-mono text-xs uppercase tracking-wider group"
             >
               <svg className="w-4 h-4 transition-transform group-hover:-translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -125,7 +125,7 @@ export default function CeliaSenekalPage() {
           {/* Content layout with image */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 max-w-5xl mx-auto">
             {/* Left: Image */}
-            <div className="relative aspect-square rounded-2xl overflow-hidden border border-outline-variant/30" style={{ background: 'rgba(18,33,49,0.5)', backdropFilter: 'blur(8px)' }}>
+            <div className="relative aspect-square rounded-2xl overflow-hidden border border-outline-variant/30" style={{ background: 'rgba(18,54,91,0.5)', backdropFilter: 'blur(8px)' }}>
               <Image
                 src="/assets/team/Celia-Senekal.png"
                 alt="Celia Senekal, executive coach in South Africa"
@@ -163,12 +163,12 @@ export default function CeliaSenekalPage() {
         <div
           className="absolute inset-0"
           style={{
-            background: 'linear-gradient(135deg, rgba(5,20,36,0.95) 0%, rgba(10,10,15,0.9) 100%)'
+            background: 'linear-gradient(135deg, rgba(8,31,55,0.95) 0%, rgba(8,31,55,0.9) 100%)'
           }}
         />
         <div
           className="absolute top-1/4 right-1/4 w-[500px] h-[500px] rounded-full pointer-events-none"
-          style={{ background: 'radial-gradient(ellipse, rgba(237,92,44,0.04) 0%, transparent 70%)', filter: 'blur(60px)' }}
+          style={{ background: 'radial-gradient(ellipse, rgba(247,141,30,0.04) 0%, transparent 70%)', filter: 'blur(60px)' }}
           aria-hidden="true"
         />
 
@@ -193,13 +193,13 @@ export default function CeliaSenekalPage() {
             {bulletPoints.map((point, index) => (
               <div
                 key={index}
-                className="group -translate-y-1 p-8 bg-[#0A1A2F]/40 backdrop-blur-sm rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 glass-card"
+                className="group -translate-y-1 p-8 bg-[#0c2a49]/40 backdrop-blur-sm rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 glass-card"
                 style={{
-                  background: 'linear-gradient(135deg, rgba(10,26,47,0.4) 0%, rgba(10,10,15,0.6) 100%)',
+                  background: 'linear-gradient(135deg, rgba(12,42,73,0.4) 0%, rgba(8,31,55,0.6) 100%)',
                   backdropFilter: 'blur(12px)'
                 }}
               >
-                <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-white mb-5 transition-colors duration-300 group-hover:bg-[#dd5128]">
+                <div className="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-white mb-5 transition-colors duration-300 group-hover:bg-[#e07b12]">
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
@@ -215,7 +215,7 @@ export default function CeliaSenekalPage() {
 
       {/* What I Do Section */}
       <section id="services" className="py-[120px] bg-surface relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full pointer-events-none" style={{ background: 'radial-gradient(ellipse, rgba(237,92,44,0.03) 0%, transparent 70%)', filter: 'blur(60px)' }} />
+        <div className="absolute top-0 right-0 w-[400px] h-[400px] rounded-full pointer-events-none" style={{ background: 'radial-gradient(ellipse, rgba(247,141,30,0.03) 0%, transparent 70%)', filter: 'blur(60px)' }} />
 
         <div className="max-w-[1280px] mx-auto px-6 lg:px-12">
           <div className="flex items-center justify-center mb-6">
@@ -234,7 +234,7 @@ export default function CeliaSenekalPage() {
               <div
                 key={index}
                 className="group -translate-y-1 p-[40px] rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35"
-                style={{ background: 'rgba(18,33,49,0.5)', backdropFilter: 'blur(8px)' }}
+                style={{ background: 'rgba(18,54,91,0.5)', backdropFilter: 'blur(8px)' }}
               >
                 <div className="w-12 h-12 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary mb-[24px] transition-colors duration-300 group-hover:bg-secondary/20">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -275,13 +275,13 @@ export default function CeliaSenekalPage() {
             willChange: 'transform'
           }}
         />
-        <div className="absolute inset-0 bg-[rgba(10,10,15,0.7)]" />
+        <div className="absolute inset-0 bg-[rgba(8,31,55,0.7)]" />
 
         <div className="relative py-[120px] max-w-6xl mx-auto px-6 lg:px-12 z-10">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px pointer-events-none" style={{ background: 'linear-gradient(to right, transparent, var(--secondary), transparent)', opacity: 0.2 }} />
 
           <div className="flex items-center justify-center mb-6">
-            <span className="label-caps text-[#ed5c2c]">Testimonials</span>
+            <span className="label-caps text-[#f78d1e]">Testimonials</span>
           </div>
 
           <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-white text-center tracking-tight mb-16 max-w-2xl mx-auto">
@@ -292,14 +292,14 @@ export default function CeliaSenekalPage() {
             {celiaTestimonials.slice(0, 6).map((testimonial, index) => (
               <div
                 key={index}
-                className="group -translate-y-1 p-8 bg-[#0A1A2F]/40 backdrop-blur-sm rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 glass-card"
+                className="group -translate-y-1 p-8 bg-[#0c2a49]/40 backdrop-blur-sm rounded-lg border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 glass-card"
                 style={{
-                  background: 'linear-gradient(135deg, rgba(10,26,47,0.4) 0%, rgba(10,10,15,0.6) 100%)',
+                  background: 'linear-gradient(135deg, rgba(12,42,73,0.4) 0%, rgba(8,31,55,0.6) 100%)',
                   backdropFilter: 'blur(12px)'
                 }}
               >
                 {/* Icon */}
-                <div className="w-10 h-10 bg-[#ed5c2c] flex items-center justify-center text-white mb-6">
+                <div className="w-10 h-10 bg-[#f78d1e] flex items-center justify-center text-white mb-6">
                   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M14.017 21v-7.03a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v7.03a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1zm4 0v-7.03a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v7.03a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1z" />
                   </svg>
@@ -313,7 +313,7 @@ export default function CeliaSenekalPage() {
                   <p className="font-display text-xl font-bold text-white uppercase tracking-tight mb-1">
                     {testimonial.name}
                   </p>
-                  <p className="text-[#ed5c2c] text-xs font-semibold uppercase tracking-wider">
+                  <p className="text-[#f78d1e] text-xs font-semibold uppercase tracking-wider">
                     {testimonial.company}
                   </p>
                 </div>
@@ -365,7 +365,7 @@ export default function CeliaSenekalPage() {
         {/* Background gradient */}
         <div
           className="absolute inset-0 pointer-events-none"
-          style={{ background: 'radial-gradient(ellipse at center, rgba(237,92,44,0.08) 0%, transparent 60%)' }}
+          style={{ background: 'radial-gradient(ellipse at center, rgba(247,141,30,0.08) 0%, transparent 60%)' }}
           aria-hidden="true"
         />
 

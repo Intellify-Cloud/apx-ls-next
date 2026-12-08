@@ -19,7 +19,7 @@ export default function TeamCompactSection() {
     <section id="team" className="relative overflow-hidden bg-surface-container-low py-20 md:py-24">
       <div
         className="absolute top-0 left-1/2 h-px w-full max-w-3xl -translate-x-1/2 pointer-events-none"
-        style={{ background: 'linear-gradient(to right, transparent, #ed5c2c, transparent)', opacity: 0.2 }}
+        style={{ background: 'linear-gradient(to right, transparent, #f78d1e, transparent)', opacity: 0.2 }}
         aria-hidden="true"
       />
 
@@ -40,7 +40,7 @@ export default function TeamCompactSection() {
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <Link
               href="/coaches"
-              className="inline-flex items-center justify-center gap-2 rounded-[12px] bg-secondary px-6 py-3 text-[16px] font-semibold leading-[24px] text-[#051424] transition-all duration-200 hover:bg-secondary-container hover:shadow-amber-btn active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#051424]"
+              className="inline-flex items-center justify-center gap-2 rounded-[12px] bg-secondary px-6 py-3 text-[16px] font-semibold leading-[24px] text-[#0c2a49] transition-all duration-200 hover:bg-secondary-container hover:shadow-amber-btn active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c2a49]"
             >
               Meet the full team
               <ArrowRight className="h-4 w-4" strokeWidth={2.4} />
@@ -58,7 +58,7 @@ export default function TeamCompactSection() {
               <Link
                 key={member.name}
                 href="/coaches"
-                className={`group relative block overflow-hidden rounded-lg border border-white/[0.12] bg-[#071524] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 ${mosaicClasses[index]}`}
+                className={`group relative block overflow-hidden rounded-lg border border-white/[0.12] bg-[#081f37] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 ${mosaicClasses[index]}`}
                 aria-label={`Meet ${member.name} on the coaches page`}
               >
                 <div className="relative h-full min-h-[92px] overflow-hidden">

@@ -93,25 +93,33 @@ export interface PrimaryCTA {
   buttonText: string
 }
 
+export interface NavItem {
+  title: string
+  url?: string
+  section?: string
+  cta?: boolean
+}
+
 export const siteContent = {
   // Navigation
   navigation: [
-    { title: "About", url: "/about" },
     { title: "Services", url: "/services" },
     { title: "Coaches", url: "/coaches" },
-    { title: "Partners", section: "clients" },
-    { title: "Testimonials", section: "testimonials" },
-    { title: "Contact", url: "/contact", cta: true },
-  ],
+    { title: "About", url: "/about" },
+    { title: "Book a Free Call", url: "/contact", cta: true },
+  ] as NavItem[],
 
   // Hero Section
   hero: {
     title: "Apex Leadership Specialists",
     subtitle: "Unlocking potential through people development",
     headline: "Lead with Clarity. Lead with Confidence.",
-    subline: "Executive coaching, facilitated learning, and people development for leaders who want to perform at their best.",
-    ctaText: "Schedule a Free Call",
+    subline: "Coaching and team development for leaders who want to bring out the best in themselves and their people.",
+    ctaText: "Book a Free Discovery Call",
     ctaLink: "/contact",
+    ctaNote: "Free 30-minute call · No obligation",
+    secondaryCtaText: "See how it works",
+    secondaryCtaLink: "#process",
   },
 
     // Scrolling Motivations Keywords
@@ -168,8 +176,8 @@ export const siteContent = {
 // Services Section / What We Do
    services: {
      sectionTitle: "SERVICES",
-     title: "What we do, and how we do it.",
-     subtitle: "Integrated solutions designed to elevate individuals, teams, and organisations.",
+     title: "How we help you grow",
+     subtitle: "Whether it's one leader or a whole leadership team, we meet you where you are and build from there.",
      items: [
        {
          title: "Leadership & Resilience Coaching",
@@ -398,9 +406,9 @@ With qualifications spanning organisational psychology, neuroscience-based coach
 
     // Clients/Partners Section
     clients: {
-      sectionTitle: "",
-      title: "Our Partners",
-      subtitle: "Trusted by leading organisations across Southern Africa.",
+      sectionTitle: "TRUSTED BY",
+      title: "Leaders across Southern Africa work with Apex",
+      subtitle: "From high-growth businesses to established institutions, organisations trust us to develop their people.",
       list: [
         { title: "Appletree", url: "https://appletreegroup.co.za/", logo: "/assets/clients/appletree-logo.png" },
         { title: "AVI-Products", url: "https://www.aviproducts.co.za/", logo: "/assets/clients/aviproducts-logo.png" },
@@ -421,8 +429,8 @@ With qualifications spanning organisational psychology, neuroscience-based coach
 
     // Testimonials Section
    testimonials: {
-     sectionTitle: "What Others Say",
-subtitle: "Trusted by leaders across industries",
+     sectionTitle: "IN THEIR WORDS",
+subtitle: "Real leaders. Real change.",
       people: [
         { name: "Travis Gale", company: "Appletree", icon: "MessageSquare", testimony: "We are privileged to partner with Craig in the coaching arena at Appletree. He is passionate about what he does which is highly infectious and inspirational to the rest of our team." },
         { name: "Anton Clarke", company: "IOEC", icon: "MessageSquare", testimony: "Craig understands the nuanced and important balance between equipping a team with tools to better cope with their stressful lives and keeping a high-performance mindset." },
@@ -488,8 +496,8 @@ subtitle: "Trusted by leaders across industries",
    // Dedicated Contact Page
    contactPage: {
      sectionTitle: "Contact",
-     contactTitle: "Get in Touch",
-     contactParagraph: "Ready to take the next step in your leadership journey? We'd love to hear from you.",
+     contactTitle: "Let's talk about your team",
+     contactParagraph: "Tell us a little about where you are and what you're facing. We'll come back to you to set up a free 30-minute discovery call.",
      socialTitle: "Connect With Us",
      contactInfo: {
        email: {
@@ -526,28 +534,28 @@ subtitle: "Trusted by leaders across industries",
 
     // Process Section (How Brands Work With Us)
     process: {
-      sectionTitle: "THE PROCESS",
-      title: "HOW BRANDS WORK WITH US",
-      subtitle: "Our proven 3-step process delivers measurable leadership transformation",
+      sectionTitle: "HOW IT WORKS",
+      title: "Three simple steps to stronger leadership",
+      subtitle: "",
       steps: [
        {
          number: "01",
-         title: "Assess & Align",
-         description: "We begin with a comprehensive leadership audit to identify strengths, gaps, and opportunities aligned with your business objectives.",
+         title: "Book a discovery call",
+         description: "A free 30-minute conversation about where you are and what you need.",
          image: "/assets/content/1_0YM6H-PpCsRLwYCpnqBYpA.jpg",
          imageAlt: "Leadership assessment workshop with team"
        },
        {
          number: "02",
-         title: "Develop & Implement",
-         description: "Custom coaching programs and development plans are created and executed with measurable milestones and accountability frameworks.",
+         title: "Get your tailored plan",
+         description: "We match you with the right coach and the right approach.",
          image: "/assets/content/360_F_170903108_dLHTUqgzwxqcOGl5ndpnHc46RhmRK5co.jpg",
          imageAlt: "Executive coaching session in progress"
        },
        {
          number: "03",
-         title: "Measure & Evolve",
-         description: "We track progress against KPIs, refine approaches based on data, and ensure sustainable leadership growth that drives business results.",
+         title: "Grow with support",
+         description: "Regular sessions turn new insight into lasting habits.",
          image: "/assets/content/images.jfif",
          imageAlt: "Leadership team reviewing progress metrics"
        },
@@ -613,34 +621,84 @@ subtitle: "Trusted by leaders across industries",
   },
 
   problemSection: {
-    headline: "High performers don't always become great leaders. And that gap can cost organisations dearly.",
+    sectionTitle: "THE CHALLENGE",
+    headline: "Most leadership teams don't struggle for lack of talent. They struggle for lack of self-awareness.",
     description: [
-      "You have talented people. But talent alone doesn't build great teams.",
-      "When leaders lack self-awareness, teams fracture, cultures stagnate, and your best people leave. You feel the pressure, but it can be hard to know where to start.",
-      "It doesn't have to be this way. Great leadership can be developed with the right guidance.",
+      "When leaders don't understand their own patterns (how they respond under pressure, how they come across to others, what drives their decisions) it creates friction.",
+      "Teams fragment. High performers disengage. And the organisation pays the price.",
+      "The good news? These patterns can be changed. But first, they need to be recognised.",
     ],
   },
 
+  // Five Signs (from the "5 Signs Your Leadership Team Needs Coaching" guide)
+  fiveSigns: {
+    sectionTitle: "LEADERSHIP GUIDE",
+    headline: "5 signs your leadership team needs coaching",
+    description: "Most leadership teams don't struggle for lack of talent. They struggle for lack of self-awareness. Here's how to spot it, and what to do about it.",
+    signs: [
+      {
+        number: "01",
+        title: "Communication keeps breaking down",
+        looksLike: "People leave meetings with different interpretations of what was decided. Feedback is avoided, or lands badly.",
+        howWeHelp: "A facilitated session that gives your team a shared language for how each person communicates and why.",
+      },
+      {
+        number: "02",
+        title: "Your best people are disengaging",
+        looksLike: "Strong performers go quiet. Enthusiasm has been replaced by compliance. The work gets done, but not the best thinking.",
+        howWeHelp: "Structured coaching conversations that help high performers feel seen, challenged, and growing again.",
+      },
+      {
+        number: "03",
+        title: "Conflict is everywhere, or completely absent",
+        looksLike: "Constant tension and derailed meetings. Or everyone nods, nothing is challenged, and decisions go untested.",
+        howWeHelp: "Facilitated work to build psychological safety and healthy team norms for debate and commitment.",
+      },
+      {
+        number: "04",
+        title: "Leaders react instead of respond",
+        looksLike: "Decisions made in the heat of the moment. Strong leaders become unpredictable, or shut down, under pressure.",
+        howWeHelp: "Brain-based resilience coaching that gives leaders practical tools to stay steady when it matters most.",
+      },
+      {
+        number: "05",
+        title: "There's no clear plan for who leads next",
+        looksLike: "The business depends on one or two key people, and promising talent isn't being developed toward leadership.",
+        howWeHelp: "An intentional people development strategy to grow your future leaders and plan for succession.",
+      },
+    ],
+    ctaText: "Recognise your team? Let's talk",
+  },
+
   benefitsSection: {
+    sectionTitle: "WHY APEX",
     headline: "More than coaching. It's the foundation for lasting leadership.",
     items: [
       {
-        title: "Proven Results",
-        description: "Leaders gain clarity, confidence, and the tools to drive meaningful change in their teams.",
+        icon: "Users",
+        title: "The Right Coach for You",
+        description: "Coaching works best with the right chemistry. We match you with a coach who fits your style, context and goals.",
       },
       {
-        title: "Tailored Approach",
-        description: "Every engagement is personalised — matched to your leader's style, context, and goals.",
+        icon: "Shield",
+        title: "Evidence-Based Tools",
+        description: "Brain-based coaching, the 5 Lens Enneagram and SCARF give insight that goes beyond surface behaviour.",
       },
       {
-        title: "Trusted Expertise",
-        description: "A curated cohort of Southern Africa's top coaches, with decades of real-world experience.",
+        icon: "Award",
+        title: "Accredited Expertise",
+        description: "Comensa-accredited coaches, NeuroLeadership Institute training and registered psychologists in our cohort.",
       },
     ],
   },
 
   guideSection: {
-    headline: "Trusted by leaders when performance and people matter.",
+    sectionTitle: "YOUR GUIDE",
+    headline: "You don't have to figure out the next step alone.",
+    paragraphs: [
+      "We know what's at stake. Leadership development isn't a nice-to-have. It's the difference between teams that thrive and teams that just survive.",
+      "Apex Leadership Specialists is a people development consultancy that works with individuals and teams to help them understand and achieve their true potential. We combine expert coaching, evidence-based tools and real organisational experience to help your leaders grow with clarity and confidence.",
+    ],
     description:
       "We understand what's at stake. Leadership development isn't a nice-to-have; it's the difference between teams that thrive and teams that just survive. That's why we combine expert coaching, evidence-based methodologies, and deep organisational experience to help your leaders grow with confidence. For years, we've worked with individuals and organisations across Southern Africa. From high-growth businesses to established institutions, helping people reach their true potential.",
   },
@@ -652,13 +710,67 @@ subtitle: "Trusted by leaders across industries",
   },
 
   successOutcomes: {
+    sectionTitle: "WHAT SUCCESS LOOKS LIKE",
     headline: "Imagine walking into every meeting with clarity about who you are as a leader and how to bring the best out of your people.",
     description:
       "With the right coach supporting you, you'll grow in self-awareness, build a team that trusts, and create a culture where performance and wellbeing go hand in hand.",
+    quote: "As a result of Craig's coaching, I successfully stepped into my senior leadership role … and most importantly, I now genuinely feel that I belong in leadership.",
+    quoteAuthor: "Senior leader, Yumbi",
+  },
+
+  // About page (lean: intro -> how we work -> client stories -> CTA)
+  aboutPage: {
+    sectionTitle: "ABOUT APEX",
+    headline: "Unlocking potential through people development",
+    intro: [
+      "Apex Leadership Specialists is a people development consultancy. We work with individuals and teams to help them understand and achieve their true potential.",
+      "We started with leadership coaching and grew from there. Whether it's one-on-one or in groups, with leaders or operational teams, we help people understand themselves, their environment, and how to be most effective within it.",
+    ],
+    approach: {
+      sectionTitle: "HOW WE WORK",
+      headline: "No one-size-fits-all.",
+      items: [
+        { icon: "Users", title: "The right coach", description: "We match you with a coach who fits your style, context and goals." },
+        { icon: "Brain", title: "Proven tools", description: "The 5 Lens Enneagram and brain-based coaching, for insight that lasts." },
+        { icon: "ShieldCheck", title: "Professional standards", description: "Our coaches work within the Comensa ethical and professional framework." },
+      ],
+    },
+    stories: {
+      sectionTitle: "CLIENT STORIES",
+      headline: "In their words",
+    },
+  },
+
+  // Home page teasers (keep short; detail lives on inner pages)
+  homePage: {
+    signs: {
+      sectionTitle: "DOES THIS SOUND FAMILIAR?",
+      headline: "Most teams don't lack talent. They lack self-awareness.",
+      linkText: "Read the 5 signs and what to do about each",
+      linkUrl: "/signs-your-team-needs-coaching",
+    },
+    services: {
+      sectionTitle: "WHAT WE DO",
+      headline: "How we help",
+      items: [
+        { icon: "Leadership", title: "Coaching", description: "One-on-one and group coaching for leaders at every stage." },
+        { icon: "Learning", title: "Team Workshops", description: "Facilitated sessions that build trust, communication and cohesion." },
+        { icon: "Strategy", title: "People Strategy", description: "Develop talent and plan for who leads next." },
+      ],
+      linkText: "Explore all services",
+      linkUrl: "/services",
+    },
+    proof: {
+      linkText: "More client stories",
+      linkUrl: "/about#testimonials",
+    },
   },
 
   primaryCTA: {
-    headline: "Schedule a Free Discovery Call",
-    buttonText: "Schedule a Free Discovery Call",
+    sectionTitle: "TAKE THE FIRST STEP",
+    headline: "Start with a conversation.",
+    description: "A free, no-obligation 30-minute call to talk about where you are and what might help.",
+    buttonText: "Book a Free Discovery Call",
+    note: "",
   },
 }

@@ -17,11 +17,11 @@ export default function MethodologySection() {
           <span className="label-caps text-secondary font-semibold">OUR METHODOLOGY</span>
         </div>
 
-        <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,26,55)] text-center tracking-tight mb-4 max-w-[850px] mx-auto">
+        <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,42,73)] text-center tracking-tight mb-4 max-w-[850px] mx-auto">
           {methodologySection.headline}
         </h2>
 
-        <p className="text-[16px] leading-[26px] text-[rgba(12,26,55,0.7)] text-center max-w-[850px] mx-auto mb-8">
+        <p className="text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] text-center max-w-[850px] mx-auto mb-8">
           {methodologySection.description}
         </p>
 
@@ -33,15 +33,15 @@ export default function MethodologySection() {
           ].map((item, index) => (
             <div
               key={index}
-              className="flex flex-col items-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,26,55,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
+              className="flex flex-col items-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,42,73,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
             >
               <div className="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center text-orange-600 mb-3 shrink-0">
                 {iconMap[item.title as keyof typeof iconMap]}
               </div>
-              <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-1">
+              <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-1">
                 {item.title}
               </h3>
-              <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,26,55,0.7)]">
+              <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,42,73,0.7)]">
                 {item.description}
               </p>
             </div>

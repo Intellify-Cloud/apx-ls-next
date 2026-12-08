@@ -12,10 +12,10 @@ export default function SubscribeSection() {
   }
 
   return (
-    <section className="py-24 md:py-32 lg:py-40 bg-[#12121A] relative overflow-hidden">
+    <section className="py-24 md:py-32 lg:py-40 bg-[#0e2f51] relative overflow-hidden">
       <div className="max-w-[800px] mx-auto px-6 lg:px-12 text-center">
         <div className="flex items-center justify-center mb-6">
-          <span className="font-mono text-xs text-[#ed5c2c] tracking-widest uppercase">{subscribe.title}</span>
+          <span className="font-mono text-xs text-[#f78d1e] tracking-widest uppercase">{subscribe.title}</span>
         </div>
 
         <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight mb-4">
@@ -26,8 +26,8 @@ export default function SubscribeSection() {
         </p>
 
         {submitted ? (
-          <div className="inline-flex items-center px-6 py-3 bg-[#ed5c2c]/15 border border-[#ed5c2c]/30 rounded-lg">
-            <span className="text-[#ed5c2c] font-medium">Thank you for subscribing!</span>
+          <div className="inline-flex items-center px-6 py-3 bg-[#f78d1e]/15 border border-[#f78d1e]/30 rounded-lg">
+            <span className="text-[#f78d1e] font-medium">Thank you for subscribing!</span>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-lg mx-auto">
@@ -37,11 +37,11 @@ export default function SubscribeSection() {
               onChange={(e) => setEmail(e.target.value)}
               placeholder="Enter your email"
               required
-              className="flex-1 w-full px-5 py-3.5 rounded-lg bg-white/5 border border-white/10 text-white placeholder-zinc-500 focus:outline-none focus:border-[#ed5c2c]/50 transition-colors"
+              className="flex-1 w-full px-5 py-3.5 rounded-lg bg-white/5 border border-white/10 text-white placeholder-zinc-500 focus:outline-none focus:border-[#f78d1e]/50 transition-colors"
             />
             <button
               type="submit"
-              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 bg-[#ed5c2c] text-[#0A0A0F] text-[16px] leading-[24px] font-semibold rounded-lg transition-all duration-200 hover:bg-[#dd5128] hover:shadow-[#ed5c2c]/50 relative z-10"
+              className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 bg-[#f78d1e] text-[#081f37] text-[16px] leading-[24px] font-semibold rounded-lg transition-all duration-200 hover:bg-[#e07b12] hover:shadow-[#f78d1e]/50 relative z-10"
             >
               Subscribe
             </button>

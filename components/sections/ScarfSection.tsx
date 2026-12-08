@@ -6,7 +6,7 @@ export default function ScarfSection() {
   const { scarf } = siteContent
 
   return (
-    <section className="py-24 md:py-32 lg:py-40 bg-[#12121A] relative overflow-hidden">
+    <section className="py-24 md:py-32 lg:py-40 bg-[#0e2f51] relative overflow-hidden">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
         
         {/* Header: Section label (centered single row) */}
@@ -30,7 +30,7 @@ export default function ScarfSection() {
            <div className="flex justify-center">
              <div className="relative w-full max-w-[320px]">
                 <div className="aspect-[4/3] rounded-xl overflow-hidden border border-white/[0.08] relative">
-                  <div className="absolute inset-0 rounded-xl border-2 border-[#ed5c2c] opacity-50 pointer-events-none z-10" />
+                  <div className="absolute inset-0 rounded-xl border-2 border-[#f78d1e] opacity-50 pointer-events-none z-10" />
                   <Image
                     src={scarf.image}
                     alt="SCARF Assessment"
@@ -40,7 +40,7 @@ export default function ScarfSection() {
                 </div>
                <div
                  className="absolute -bottom-6 -left-6 w-32 h-32 rounded-full pointer-events-none"
-                 style={{ background: 'radial-gradient(ellipse, rgba(237,92,44,0.15) 0%, transparent 70%)', filter: 'blur(20px)' }}
+                 style={{ background: 'radial-gradient(ellipse, rgba(247,141,30,0.15) 0%, transparent 70%)', filter: 'blur(20px)' }}
                  aria-hidden="true"
                />
              </div>
@@ -50,7 +50,7 @@ export default function ScarfSection() {
            <div className="space-y-5">
               {scarf.benefits.map((benefit, index) => (
                 <div key={index} className="flex items-start gap-3">
-                  <Check className="w-5 h-5 text-[#ed5c2c] flex-shrink-0" strokeWidth={2.5} />
+                  <Check className="w-5 h-5 text-[#f78d1e] flex-shrink-0" strokeWidth={2.5} />
                   <span className="text-zinc-300 leading-relaxed">{benefit}</span>
                 </div>
               ))}
@@ -67,7 +67,7 @@ export default function ScarfSection() {
           <div className="flex justify-center">
             <a
               href={scarf.buttonLink}
-              className="inline-flex items-center px-6 py-3 bg-[#ed5c2c] text-[#0A0A0F] text-[16px] leading-[24px] font-semibold rounded-lg transition-all duration-200 hover:bg-[#dd5128] hover:shadow-[#ed5c2c]/50 relative z-10"
+              className="inline-flex items-center px-6 py-3 bg-[#f78d1e] text-[#081f37] text-[16px] leading-[24px] font-semibold rounded-lg transition-all duration-200 hover:bg-[#e07b12] hover:shadow-[#f78d1e]/50 relative z-10"
             >
               {scarf.buttonText}
             </a>

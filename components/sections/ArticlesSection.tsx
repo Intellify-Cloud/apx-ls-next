@@ -5,16 +5,16 @@ export default function ArticlesSection() {
   const { articles } = siteContent
 
   return (
-    <section id="articles" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#051424] relative overflow-hidden">
+    <section id="articles" className="py-[96px] md:py-[128px] lg:py-[160px] bg-[#0c2a49] relative overflow-hidden">
       <div
         className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px pointer-events-none"
-        style={{ background: 'linear-gradient(to right, transparent, rgba(237,92,44,0.15), transparent)' }}
+        style={{ background: 'linear-gradient(to right, transparent, rgba(247,141,30,0.15), transparent)' }}
         aria-hidden="true"
       />
 
       <div className="max-w-[800px] mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-center mb-[24px]">
-          <span className="font-mono text-xs text-[#ed5c2c] tracking-widest uppercase">Insights</span>
+          <span className="font-mono text-xs text-[#f78d1e] tracking-widest uppercase">Insights</span>
         </div>
 
         <h2 className="font-heading text-3xl md:text-4xl font-bold text-white text-center tracking-tight mb-[96px] max-w-[800px] mx-auto">
@@ -44,7 +44,7 @@ export default function ArticlesSection() {
                 </div>
               </div>
               <div className="p-6">
-                <h3 className="font-heading text-lg font-bold text-white mb-3 group-hover:text-[#ed5c2c] transition-colors">
+                <h3 className="font-heading text-lg font-bold text-white mb-3 group-hover:text-[#f78d1e] transition-colors">
                   {article.title}
                 </h3>
                 <p className="text-zinc-400 text-sm leading-relaxed">

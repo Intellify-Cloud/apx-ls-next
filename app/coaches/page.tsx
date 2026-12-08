@@ -25,8 +25,8 @@ export default function CoachesPage() {
   const coaches = siteContent.team.people
 
   return (
-    <main className="bg-[#051424] pt-20">
-      <section className="py-20 md:py-24 lg:py-32 bg-[#051424]">
+    <main className="bg-[#0c2a49] pt-20">
+      <section className="py-20 md:py-24 lg:py-32 bg-[#0c2a49]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-12 text-center">
           <div className="flex items-center justify-center mb-4">
             <span className="label-caps text-secondary font-semibold">Meet the Coaches</span>
@@ -57,7 +57,7 @@ export default function CoachesPage() {
               return (
                 <article
                   key={coach.name}
-                  className="group flex flex-col overflow-hidden -translate-y-1 bg-white border border-[rgba(12,26,55,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
+                  className="group flex flex-col overflow-hidden -translate-y-1 bg-white border border-[rgba(12,42,73,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
                 >
                   <div className="relative aspect-[4/3] bg-[#e8ecef]">
                     <Image
@@ -71,22 +71,22 @@ export default function CoachesPage() {
 
                   <div className="flex flex-col flex-1 p-6">
                     <p className="label-caps text-secondary font-semibold mb-3">{coach.role}</p>
-                    <h2 className="font-display text-2xl md:text-3xl font-bold text-[rgb(12,26,55)] tracking-tight mb-3">
+                    <h2 className="font-display text-2xl md:text-3xl font-bold text-[rgb(12,42,73)] tracking-tight mb-3">
                       {name}
                     </h2>
-                    <p className="font-inter text-[16px] leading-[26px] text-[rgba(12,26,55,0.7)] mb-5">
+                    <p className="font-inter text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] mb-5">
                       {coach.focus}
                     </p>
 
                     <div className="mt-auto">
-                      <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-3">
+                      <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-3">
                         Qualifications & experience
                       </h3>
                       <ul className="space-y-3 mb-6">
                         {coach.qualifications.slice(0, 4).map((qualification) => (
                           <li
                             key={qualification}
-                            className="flex gap-3 font-inter text-[14px] leading-[23px] text-[rgba(12,26,55,0.7)]"
+                            className="flex gap-3 font-inter text-[14px] leading-[23px] text-[rgba(12,42,73,0.7)]"
                           >
                             <BadgeCheck className="mt-0.5 h-4 w-4 shrink-0 text-orange-600" strokeWidth={1.5} />
                             <span>{qualification}</span>
@@ -110,7 +110,7 @@ export default function CoachesPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-24 lg:py-32 bg-[#051424] text-center">
+      <section className="py-20 md:py-24 lg:py-32 bg-[#0c2a49] text-center">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
           <div className="flex items-center justify-center mb-4">
             <span className="label-caps text-secondary font-semibold">Coaching Chemistry</span>

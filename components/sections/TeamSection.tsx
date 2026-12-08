@@ -40,7 +40,7 @@ export default function TeamSection() {
                 className={`group -translate-y-1 rounded-lg overflow-hidden border border-white/[0.12] shadow-glow-sm transition-colors duration-300 hover:border-secondary/35 relative ${
                   isClickable ? 'cursor-pointer' : ''
                 }`}
-                style={{ background: '#071524' }}
+                style={{ background: '#081f37' }}
               >
                 {/* Photo */}
                 <div className="aspect-square bg-surface-container-lowest relative overflow-hidden">

@@ -1,14 +1,34 @@
 import './globals.css'
 import type { Metadata } from 'next'
-import { Mulish, JetBrains_Mono } from 'next/font/google'
+import { JetBrains_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import Script from 'next/script'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import JsonLd from '../components/JsonLd'
 
-const mulish = Mulish({
-  subsets: ['latin'],
-  variable: '--font-mulish',
+// Brand fonts (ALS brand pack): Jost for body/UI, URW Bookman for headings
+const jost = localFont({
+  src: [
+    { path: './fonts/Jost-300-Light.ttf', weight: '300', style: 'normal' },
+    { path: './fonts/Jost-300-LightItalic.ttf', weight: '300', style: 'italic' },
+    { path: './fonts/Jost-500-Medium.ttf', weight: '500', style: 'normal' },
+    { path: './fonts/Jost-500-MediumItalic.ttf', weight: '500', style: 'italic' },
+    { path: './fonts/Jost-700-Bold.ttf', weight: '700', style: 'normal' },
+    { path: './fonts/Jost-700-BoldItalic.ttf', weight: '700', style: 'italic' },
+  ],
+  variable: '--font-jost',
+  display: 'swap',
+})
+
+const bookman = localFont({
+  src: [
+    { path: './fonts/URWBookman-Light.ttf', weight: '300', style: 'normal' },
+    { path: './fonts/URWBookman-LightItalic.ttf', weight: '300', style: 'italic' },
+    { path: './fonts/URWBookman-Demi.ttf', weight: '600', style: 'normal' },
+    { path: './fonts/URWBookman-DemiItalic.ttf', weight: '600', style: 'italic' },
+  ],
+  variable: '--font-bookman',
   display: 'swap',
 })
 
@@ -66,7 +86,11 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/favicon.png',
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/icon.png', type: 'image/png', sizes: '512x512' },
+    ],
+    apple: '/apple-touch-icon.png',
   },
 }
 
@@ -76,12 +100,12 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${mulish.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" className={`${jost.variable} ${bookman.variable} ${jetbrainsMono.variable}`}>
       <body suppressHydrationWarning>
         <JsonLd />
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#ed5c2c] focus:text-[#051424] focus:text-[16px] focus:leading-[24px] focus:rounded-[12px] focus:font-medium"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#f78d1e] focus:text-[#0c2a49] focus:text-[16px] focus:leading-[24px] focus:rounded-[12px] focus:font-medium"
         >
           Skip to main content
         </a>

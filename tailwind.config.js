@@ -7,19 +7,19 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: '#051424',
+        background: '#0c2a49',
         surface: {
-          DEFAULT: '#051424',
-          dim: '#051424',
-          bright: '#2c3a4c',
+          DEFAULT: '#0c2a49',
+          dim: '#0a2440',
+          bright: '#2a5580',
           container: {
-            lowest: '#010f1f',
-            low: '#0d1c2d',
-            DEFAULT: '#122131',
-            high: '#1c2b3c',
-            highest: '#273647',
+            lowest: '#081f37',
+            low: '#0e2f51',
+            DEFAULT: '#12365b',
+            high: '#1a4068',
+            highest: '#224a74',
           },
-          variant: '#273647',
+          variant: '#224a74',
         },
         primary: {
           DEFAULT: '#bec6e0',
@@ -28,10 +28,10 @@ module.exports = {
           'fixed-dim': '#bec6e0',
         },
         secondary: {
-          DEFAULT: '#ed5c2c',
-          container: '#dd5128',
-          fixed: '#fde8e0',
-          'fixed-dim': '#ed5c2c',
+          DEFAULT: '#f78d1e',
+          container: '#e07b12',
+          fixed: '#fee8d0',
+          'fixed-dim': '#f78d1e',
         },
         tertiary: {
           DEFAULT: '#bcc7de',
@@ -59,17 +59,17 @@ module.exports = {
         'on-error-container': '#ffdad6',
       },
       fontFamily: {
-        sans: ['var(--font-mulish)', 'system-ui', 'sans-serif'],
-        display: ['var(--font-mulish)', 'system-ui', 'sans-serif'],
-        inter: ['var(--font-mulish)', 'system-ui', 'sans-serif'],
-        manrope: ['var(--font-mulish)', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-jost)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-bookman)', 'Bookman Old Style', 'Georgia', 'serif'],
+        inter: ['var(--font-jost)', 'system-ui', 'sans-serif'],
+        manrope: ['var(--font-jost)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-jetbrains-mono)', 'monospace'],
       },
       boxShadow: {
         'glow-sm': '0 0 20px rgba(190, 198, 224, 0.1)',
         'glow-md': '0 0 40px rgba(190, 198, 224, 0.15)',
         'glow-lg': '0 0 60px rgba(190, 198, 224, 0.2)',
-        'amber-btn': '0 0 20px rgba(237, 92, 44, 0.3)',
+        'amber-btn': '0 0 20px rgba(247, 141, 30, 0.3)',
       },
       borderRadius: {
         sm: '0.25rem',

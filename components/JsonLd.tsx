@@ -5,7 +5,7 @@ export default function JsonLd() {
     '@id': 'https://apexleadership.co.za/#localbusiness',
     name: 'Apex Leadership Specialists',
     url: 'https://apexleadership.co.za',
-    logo: 'https://apexleadership.co.za/assets/logo/als-logo.png',
+    logo: 'https://apexleadership.co.za/assets/logo/brand/als-landscape-full-colour.png',
     image: 'https://apexleadership.co.za/assets/social/og-image.jpg',
     description: 'Apex Leadership Specialists is a people development consultancy that works with individuals and teams to help them understand and achieve their true potential.',
     email: 'craig@apexcoaching.co.za',

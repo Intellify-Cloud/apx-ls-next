@@ -44,7 +44,7 @@ export default function ThreePlainCardsSection({ title, subtitle, cards }: Three
             {sectionTitle}
           </span>
         </div>
-        <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,26,55)] text-center tracking-tight mb-10 md:mb-12 max-w-[850px] mx-auto">
+        <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-[rgb(12,42,73)] text-center tracking-tight mb-10 md:mb-12 max-w-[850px] mx-auto">
           {sectionSubtitle}
         </h2>
 
@@ -52,14 +52,14 @@ export default function ThreePlainCardsSection({ title, subtitle, cards }: Three
           {sectionCards.map((card, index) => (
             <div
               key={index}
-              className="flex aspect-[1.618/1] flex-col items-center justify-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,26,55,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
+              className="flex aspect-[1.618/1] flex-col items-center justify-center text-center -translate-y-1 p-6 bg-white border border-[rgba(12,42,73,0.12)] rounded-lg shadow-lg transition-colors duration-300 hover:border-secondary/35"
             >
               {card.icon && (
                 <div className="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center text-orange-600 mb-3">
                   {card.icon}
                 </div>
               )}
-              <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-1">
+              <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-1">
                 {card.title}
               </h3>
               {card.subLabel && (
@@ -67,7 +67,7 @@ export default function ThreePlainCardsSection({ title, subtitle, cards }: Three
                   {card.subLabel}
                 </p>
               )}
-              <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,26,55,0.7)]">
+              <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,42,73,0.7)]">
                 {card.description}
               </p>
             </div>
