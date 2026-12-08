@@ -1,68 +1,41 @@
 # Components
 
-This file keeps lightweight notes for reusable components that need usage context beyond their source code.
+Lightweight notes for components that need context beyond their source. Copy lives in `lib/data.ts` (mirrored in `sitetext.yml`); components read from `siteContent`.
 
-## TeamLoop
+## Shared
 
-File: `components/sections/TeamLoop.tsx`
+| Component | Used on | Notes |
+| --- | --- | --- |
+| `components/Navbar.tsx` | all pages | Reads `siteContent.navigation` (typed `NavItem[]`). The item with `cta: true` renders as the orange button. |
+| `components/Footer.tsx` | all pages | Quick links also come from `siteContent.navigation`. |
+| `components/sections/HeroSection.tsx` | home | Rotating background images; copy from `siteContent.hero`. |
+| `components/sections/PrimaryCTASection.tsx` | end of every page | "Start with a conversation." Copy from `siteContent.primaryCTA`. |
+| `components/sections/ClientsSection.tsx` | Craig Stuart profile | Card-style client carousel. The home page uses the lighter `home/LogoStrip` instead. |
 
-`TeamLoop` renders a responsive grid of coach/team cards from `siteContent.team.people` by default.
+## Home (`components/sections/home/`)
 
-### Import
+| Component | Notes |
+| --- | --- |
+| `LogoStrip` | Greyscale logo marquee. Uses `public/assets/clients/strip/<name>.png` (trimmed, normalised to equal visual weight, 128px tall). Add a processed copy there for any new client logo. |
+| `SignsTeaser` | The five sign titles from `siteContent.fiveSigns`, linking to `/signs-your-team-needs-coaching`. |
+| `ServicesTeaser` | Three core services from `siteContent.homePage.services`, linking to `/services`. |
+| `Steps` | "How it works" from `siteContent.process`. Has `id="process"` for the hero's "See how it works" link. |
+| `FeaturedQuote` | One quote from `siteContent.successOutcomes`, linking to `/about#testimonials`. |
 
-```tsx
-import { TeamLoop } from '@/components/sections/TeamLoop'
-```
+## About (`components/sections/about/`)
 
-### Basic Usage
+`AboutIntro` (page `h1`), `Approach` (how we work + accreditation logos), `ClientStories` (all testimonials, `id="testimonials"`). Copy from `siteContent.aboutPage` and `siteContent.testimonials`.
 
-```tsx
-<TeamLoop />
-```
+## Signs (`components/sections/signs/`)
 
-### Props
+`SignsArticle` renders the `/signs-your-team-needs-coaching` page: navy header with `h1`, then one row per sign (`siteContent.fiveSigns`).
 
-| Prop | Type | Default | Purpose |
-| --- | --- | --- | --- |
-| `limit` | `number` | none | Maximum number of people to render |
-| `offset` | `number` | `0` | Skip the first N people |
-| `reversed` | `boolean` | `false` | Reverse rendered order |
-| `showHeader` | `boolean` | `true` | Show or hide section header |
-| `people` | `TeamMember[]` | `siteContent.team.people` | Override the source data |
+## Coach pages
 
-### Examples
+`CoachHero` and `Coach2TextColumnSection` are **locked** (see `AGENTS.md`). `Coach3Card` and `CoachCTA` support the individual coach profile pages.
 
-```tsx
-<TeamLoop limit={3} />
-<TeamLoop limit={3} offset={1} showHeader={false} />
-<TeamLoop reversed />
-<TeamLoop people={customTeam} showHeader={false} />
-```
+## Kept for upcoming work
 
-### Data Shape
-
-```ts
-interface TeamMember {
-  name: string
-  role: string
-  image?: string
-  focus?: string
-  howIHelp?: string
-  whatIDo?: Array<{ title: string; description: string }>
-  aboutCraig?: string
-  qualifications?: string[]
-  experience?: string[]
-}
-```
-
-### Behavior
-
-- Renders 1 column on mobile, 2 on tablet, and 3 on desktop.
-- Uses the first initial as a fallback when `image` is missing.
-- Shows up to 3 qualifications or up to 2 `whatIDo` items.
-- Builds profile links from the coach name, e.g. `/coaches/craig-stuart`.
-- Shows a simple empty state if no people are provided.
-
-### Related Example File
-
-`components/sections/TeamLoopUsage.examples.tsx` contains development examples. It is not imported by the app.
+- `ContactFormSection`: reusable contact form; not wired to email yet.
+- `SubscribeSection`: email capture; candidate for the lead magnet once delivery is automated.
+- `2ColumnLImageRTextCards` (locked) and `ThreeRowTTextM3CardsBText`: not currently used on any page.

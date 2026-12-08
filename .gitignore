@@ -9,3 +9,6 @@ Gemfile.lock
 unused  
 bootstrap-reference.html  
 .next/ 
+
+# Brand pack source files (logo pack, fonts, lead magnet PDF) - kept out of public/ and git
+brand-assets/

@@ -90,28 +90,25 @@ All hero section copy is centralized in `lib/data.ts` under the `hero` key:
 - `ctaText`: Primary CTA button text
 
 ### Home Page Sections (app/page.tsx order)
-Story arc: promise → proof → problem → self-diagnosis → guide → offer → plan → success → proof → call to action.
-1. HeroSection - "Lead with Clarity. Lead with Confidence." + primary/secondary CTA
-2. ScrollingMotivationsSection
-3. ClientsSection - early social proof ("Trusted by")
-4. ProblemPullQuoteSection - the challenge (copy in `problemSection`)
-5. FiveSignsSection - "5 signs your leadership team needs coaching" (from the lead magnet PDF)
-6. GuideSection - "You don't have to figure out the next step alone." + stats + accreditations
-7. BenefitsSection - "Why Apex"
-8. ServicesSection - "How we help you grow"
-9. ProcessSection - "How it works" (3 steps, anchor `#process`)
-10. TwoColumnLeft1ImageRight (Transformation Through Action)
-11. SuccessOutcomesSection - outcome picture + featured client quote
-12. TestimonialsCompactSection
-13. PrimaryCTASection - "The cost of waiting is higher than the cost of starting."
-14. TeamCompactSection
-15. ContactFormSection
+Lean home page, one idea per section; detail lives on inner pages.
+1. HeroSection - headline, one line, primary + "See how it works" CTA
+2. home/LogoStrip - "Trusted by teams at" (normalised logos in `public/assets/clients/strip/`)
+3. home/SignsTeaser - the 5 sign titles → `/signs-your-team-needs-coaching`
+4. home/ServicesTeaser - 3 core services → `/services`
+5. home/Steps - "How it works", 3 steps (anchor `#process`)
+6. home/FeaturedQuote - one client quote → `/about#testimonials`
+7. PrimaryCTASection - "Start with a conversation."
+
+Other pages: `/about` (about/AboutIntro, about/Approach, about/ClientStories), `/services`, `/coaches`, `/signs-your-team-needs-coaching` (signs/SignsArticle). All end with PrimaryCTASection.
 
 Primary CTA everywhere: "Book a Free Discovery Call" → `/contact`.
 
 ### Animation Settings
 - Scroll animations: 70s duration for smooth, deliberate movement
 - Hover pause: All carousels pause on hover
+
+### Brand Assets
+Source brand pack lives in `brand-assets/` (git-ignored, never in `public/`). See `docs/DESIGN.md` → "Brand Assets".
 
 ### Reference
 See `docs/DESIGN.md` → "Site Content Management" section for detailed documentation.

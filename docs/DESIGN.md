@@ -10,29 +10,50 @@ This is the living design reference for the site. Agent-specific lock rules live
 - Orange used as an intentional accent, not a general decoration color
 - Motion should be subtle and purposeful
 
+## Brand Assets
+
+The ALS brand pack (logo pack, font files, colour chips, lead magnet PDF) lives in `brand-assets/` at the project root. It is git-ignored and deliberately kept out of `public/` so it is never served.
+
+- Logos in use: `public/assets/logo/brand/` (landscape, trimmed to 800px wide)
+  - Dark backgrounds (navbar, footer): `als-landscape-white-alpenglow*.png` (white + orange dot)
+  - Light backgrounds: `als-landscape-full-colour*.png` (primary full colour)
+  - Use the "no strapline" version below ~60px tall; the strapline is unreadable at that size.
+- Favicon set: `public/favicon.ico`, `public/icon.png`, `public/apple-touch-icon.png` (white A mark + orange dot on a navy tile)
+- Client logo strip: `public/assets/clients/strip/` holds trimmed copies normalised to equal visual weight. Process any new client logo the same way before adding it.
+
 ## Core Palette
+
+Brand colours (from the ALS colour chips):
+
+| Brand name | HEX | RGB | CMYK |
+| --- | --- | --- | --- |
+| Everest Alpenglow (orange) | `#f78d1e` | 247/141/30 | 0/54/100/0 |
+| Sagarmatha Midnight (navy) | `#0c2a49` | 12/42/73 | 90/86/25/60 |
 
 Use Tailwind tokens from `tailwind.config.js` wherever possible.
 
 | Role | Value | Tailwind |
 | --- | --- | --- |
-| Dark navy background | `#051424` | `bg-background`, `bg-surface` |
-| Dark navy text | `rgb(12,26,55)` | arbitrary value |
-| Muted dark text | `rgba(12,26,55,0.7)` | arbitrary value |
-| Main orange | `#ed5c2c` | `text-secondary`, `bg-secondary` |
-| Orange hover | `#dd5128` | `bg-secondary-container` |
+| Dark navy background | `#0c2a49` | `bg-background`, `bg-surface` |
+| Deepest navy (footer, contact) | `#081f37` | `bg-surface-container-lowest` |
+| Dark navy text | `rgb(12,42,73)` | arbitrary value |
+| Muted dark text | `rgba(12,42,73,0.7)` | arbitrary value |
+| Main orange | `#f78d1e` | `text-secondary`, `bg-secondary` |
+| Orange hover | `#e07b12` | `bg-secondary-container` |
+| Orange text on white (contrast-safe) | `text-orange-600` | Tailwind default |
 | Light section | `#F8F8F6` | arbitrary value |
 | White cards | `#ffffff` | `bg-white` |
-| Dark surface card | `#0d1c2d` | `bg-surface-container-low` |
 | Dark card text | `#d4e4fa` | `text-on-surface` |
 | Muted dark-card text | `#c6c6cd` | `text-on-surface-variant` |
+
+Text on orange buttons is navy (`text-[#0c2a49]`), not white: white on `#f78d1e` fails contrast.
 
 ## Readability Rules
 
 Light backgrounds and light cards must use dark text:
 
-- Titles: `text-[rgb(12,26,55)]`
-- Body: `text-[rgba(12,26,55,0.7)]` or `text-[rgb(12,26,55)]`
+- Titles: `text-[rgb(12,42,73)]`
+- Body: `text-[rgba(12,42,73,0.7)]` or `text-[rgb(12,42,73)]`
 - Never use `text-on-surface`, `#d4e4fa`, or similarly light colors on white or off-white cards.
 
 Dark backgrounds should use:
@@ -43,8 +64,11 @@ Dark backgrounds should use:
 
 ## Typography
 
-- Headings: `font-display` / Manrope
-- Body: `font-sans` / Inter
+Brand fonts, loaded locally with `next/font/local` from `app/fonts/` (see `app/layout.tsx`):
+
+- Headings: `font-display` → URW Bookman (Light 300, Demi 600)
+- Body and UI: `font-sans` → Jost (Light 300, Medium 500, Bold 700)
+- `font-inter` and `font-manrope` are legacy aliases that now also map to Jost.
 - Use compact, bold headings.
 - Use readable body copy with generous line height.
 - Eyebrow labels use uppercase/caps styling through `label-caps` where available.
@@ -98,10 +122,10 @@ Default icon-over-title card pattern:
   <div className="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center shrink-0 mb-3">
     <Icon className="w-5 h-5 text-orange-600" />
   </div>
-  <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,26,55)] mb-1">
+  <h3 className="font-manrope font-bold text-[18px] leading-[25px] text-[rgb(12,42,73)] mb-1">
     Title
   </h3>
-  <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,26,55,0.7)]">
+  <p className="font-inter font-normal text-[14px] leading-[23px] text-[rgba(12,42,73,0.7)]">
     Body copy.
   </p>
 </div>
@@ -115,6 +139,14 @@ Default icon-over-title card pattern:
 - Hover states can use `bg-secondary-container`.
 - Keep one primary CTA per section when possible.
 - Button motion should be restrained: small lift or color change.
+
+## Content & Page Principles
+
+- One idea per section. Short headline, at most one or two sentences of body copy.
+- Detail lives on inner pages; the home page teases and links ("Explore all services →").
+- One primary CTA everywhere: "Book a Free Discovery Call" → `/contact`.
+- Inner pages open with a navy header (`pt-36`, label + `h1` + one line) and close with `PrimaryCTASection`.
+- Prefer divided rows and plain typography over stacks of shadowed cards.
 
 ## Locked Section Notes
 
