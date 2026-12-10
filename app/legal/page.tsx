@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Legal | Apex Leadership Specialists',
 }
 
-const email = 'craig@apexcoaching.co.za'
+const email = 'craig@apexleadership.co.za'
 
 export default function LegalPage() {
   return (

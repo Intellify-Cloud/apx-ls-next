@@ -23,19 +23,19 @@ export default function CoachCTA({
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12">
-          <div className="flex items-center gap-3 text-on-surface-variant">
-            <Mail className="w-5 h-5 text-secondary" strokeWidth={1.5} />
-            <span>craig@apexcoaching.co.za</span>
-          </div>
-          <div className="flex items-center gap-3 text-on-surface-variant">
-            <Phone className="w-5 h-5 text-secondary" strokeWidth={1.5} />
+          <a href="mailto:craig@apexleadership.co.za" className="flex items-center gap-3 text-on-surface-variant hover:text-secondary transition-colors">
+            <Mail className="w-5 h-5 text-secondary" strokeWidth={1.5} aria-hidden="true" />
+            <span>craig@apexleadership.co.za</span>
+          </a>
+          <a href="tel:+27733167105" className="flex items-center gap-3 text-on-surface-variant hover:text-secondary transition-colors">
+            <Phone className="w-5 h-5 text-secondary" strokeWidth={1.5} aria-hidden="true" />
             <span>+27 73 316 7105</span>
-          </div>
+          </a>
         </div>
 
         <Link
           href={`/contact?coach=${coachId}`}
-          className="inline-flex items-center px-8 py-4 bg-secondary text-on-primary text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
+          className="inline-flex items-center px-8 py-4 bg-secondary text-[#0c2a49] text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-surface"
         >
           Schedule a Consultation
         </Link>

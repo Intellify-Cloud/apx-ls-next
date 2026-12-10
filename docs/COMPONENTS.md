@@ -32,7 +32,17 @@ Lightweight notes for components that need context beyond their source. Copy liv
 
 ## Coach pages
 
-`CoachHero` and `Coach2TextColumnSection` are **locked** (see `AGENTS.md`). `Coach3Card` and `CoachCTA` support the individual coach profile pages.
+Every dedicated coach page (`app/coaches/<slug>/page.tsx`) renders `components/sections/coach/CoachProfile.tsx` with the coach's data from `siteContent.team.people`, so all profiles share one layout:
+
+1. `CoachHero` (locked): "Back to coaches" link, title, description, CTA, photo with name card
+2. `Coach2TextColumnSection` (locked): About + qualifications
+3. How I can help: intro from `howIHelp`, then its bullet list (hidden if no `howIHelp`)
+4. `Coach3Card`: My Approach, from `whatIDo` (subtitle built from the item titles)
+5. Testimonials that mention the coach (hidden if none)
+6. `home/LogoStrip`
+7. `CoachCTA`: email/phone links and contact button
+
+To add a profile: give the coach `aboutCraig`, `howIHelp` and `whatIDo` in `lib/data.ts`, add a page that renders `CoachProfile`, add the slug to `coachProfileLinks` in `app/coaches/page.tsx`, and add the route to `app/sitemap.ts`.
 
 ## Kept for upcoming work
 

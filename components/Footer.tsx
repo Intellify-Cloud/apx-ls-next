@@ -120,10 +120,10 @@ export default function Footer() {
             </div>
              <p className="text-on-surface-variant/60 text-sm">
                <a
-                 href="mailto:craig@apexcoaching.co.za"
+                 href="mailto:craig@apexleadership.co.za"
                  className="hover:text-secondary transition-colors"
                >
-                 craig@apexcoaching.co.za
+                 craig@apexleadership.co.za
                </a>
              </p>
           </div>

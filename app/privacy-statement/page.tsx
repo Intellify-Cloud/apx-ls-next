@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 const company = 'Apex Leadership Specialists'
 const address = 'Durban North, KwaZulu-Natal, South Africa'
 const url = 'www.apexleadership.co.za'
-const email = 'craig@apexcoaching.co.za'
+const email = 'craig@apexleadership.co.za'
 
 export default function PrivacyStatementPage() {
   return (

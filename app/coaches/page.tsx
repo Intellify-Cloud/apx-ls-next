@@ -40,12 +40,12 @@ export default function CoachesPage() {
 
       <section className="py-20 md:py-28 bg-[#F8F8F6]">
         <div className="max-w-[1200px] mx-auto px-6 lg:px-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 items-start">
+          <div className="flex flex-wrap justify-center gap-6 lg:gap-8">
             {coaches.map((coach) => {
               const profileHref = coachProfileLinks[plain(coach.name)]
 
               return (
-                <article key={coach.name} className="flex flex-col overflow-hidden bg-white border border-[rgba(12,42,73,0.08)] rounded-lg">
+                <article key={coach.name} className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-22px)] flex flex-col overflow-hidden bg-white border border-[rgba(12,42,73,0.08)] rounded-lg">
                   <div className="relative aspect-[4/3] bg-[#e8ecef]">
                     <Image
                       src={coach.image}
@@ -56,10 +56,10 @@ export default function CoachesPage() {
                     />
                   </div>
 
-                  <div className="p-6">
+                  <div className="p-6 flex flex-col flex-1">
                     <p className="label-caps text-orange-600 mb-2">{coach.role}</p>
                     <h2 className="font-display text-[26px] font-bold text-[rgb(12,42,73)] tracking-tight mb-3">{coach.name}</h2>
-                    <p className="text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] mb-5">{coach.focus}</p>
+                    <p className="text-[16px] leading-[26px] text-[rgba(12,42,73,0.7)] mb-5 flex-1">{coach.focus}</p>
 
                     <details className="group border-t border-[rgba(12,42,73,0.1)] pt-4 mb-5">
                       <summary className="flex items-center justify-between cursor-pointer list-none font-semibold text-[15px] text-[rgb(12,42,73)] [&::-webkit-details-marker]:hidden">

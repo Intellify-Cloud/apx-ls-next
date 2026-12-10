@@ -31,9 +31,9 @@ export default function Approach() {
           ))}
         </div>
 
-        <div className="mt-16 flex items-center justify-center gap-10">
-          <Image src="/assets/textblock/ComenSA-Logo.png" alt="Comensa member" width={140} height={48} style={{ height: '40px', width: 'auto' }} />
-          <Image src="/assets/textblock/5-Lenses-Enneagram.png" alt="Five Lens People Development certified practitioner" width={140} height={48} style={{ height: '48px', width: 'auto' }} />
+        <div className="mt-20 flex flex-wrap items-center justify-center gap-x-16 gap-y-10">
+          <Image src="/assets/textblock/ComenSA-Logo-trim.png" alt="Comensa member" width={490} height={94} className="h-[48px] md:h-[60px] w-auto" />
+          <Image src="/assets/textblock/5-Lenses-Enneagram-trim.png" alt="Five Lens People Development certified practitioner" width={759} height={764} className="h-[96px] md:h-[120px] w-auto" />
         </div>
       </div>
     </section>

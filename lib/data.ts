@@ -345,7 +345,7 @@ Based in South Africa, I work with clients across industries and cultures, bring
         name: "Julie Robinson",
         role: "Executive Coach & Industrial/Organisational Psychologist",
         image: "/assets/team/Julie-Robinson - Copy.png",
-        focus: "Julie brings a unique mindbody approach to leadership, self-awareness, and wellbeing.",
+        focus: "Julie brings a unique mind-body approach to leadership, self-awareness, and wellbeing.",
         howIHelp: `Julie helps leaders build deeper self-awareness, resilience, and sustainable performance by working with both the mind and body. Her coaching is especially valuable for people navigating pressure, transition, burnout risk, or complex interpersonal dynamics.
 
 The people who benefit the most from my coaching are:
@@ -379,6 +379,16 @@ With qualifications spanning organisational psychology, neuroscience-based coach
           "Certified Business Psychologist with the Association for Business Psychology (UK)",
           "Advanced Pneumanity Breathwork Practitioner",
           "Accredited Heartlines What's Your Story? Facilitator",
+        ],
+      },
+      {
+        name: "Vusi Kokela",
+        role: "Executive Coach",
+        image: "/assets/team/Vusi-Kokela.png",
+        focus: "Vusi empowers high-achieving leaders to unleash their potential, develop emotional intelligence, and create a more sustainable future through clarity, connection, confidence, and courage.",
+        qualifications: [
+          "Certified Conscious Coaching Programme Facilitator",
+          "8 years of coaching experience across government, finance, retail and project management",
         ],
       },
     ],
@@ -502,7 +512,7 @@ subtitle: "Real leaders. Real change.",
      contactInfo: {
        email: {
          label: "Email",
-         value: "craig@apexcoaching.co.za"
+         value: "craig@apexleadership.co.za"
        },
        phone: {
          label: "Phone",
@@ -514,8 +524,7 @@ subtitle: "Real leaders. Real change.",
        }
      },
      ContactSocialLinks: [
-       { url: "https://www.facebook.com/ApexLeadershipSpecialists/", platform: "facebook" },
-       { url: "https://www.linkedin.com/company/apex-leadership-specialists/", platform: "linkedin" },
+       { url: "https://www.linkedin.com/company/apexleadershipspecialists/", platform: "linkedin" },
        { url: "https://wa.me/27733167105", platform: "whatsapp" },
      ],
      formTitle: "Send us a Message",
@@ -565,8 +574,7 @@ subtitle: "Real leaders. Real change.",
     footer: {
       legal: "© Apex Leadership Specialists",
       social: [
-        { url: "https://www.facebook.com/ApexLeadershipSpecialists/", platform: "facebook" },
-        { url: "https://www.linkedin.com/company/apex-leadership-specialists/", platform: "linkedin" },
+        { url: "https://www.linkedin.com/company/apexleadershipspecialists/", platform: "linkedin" },
         { url: "https://wa.me/27733167105", platform: "whatsapp" },
       ],
     },
