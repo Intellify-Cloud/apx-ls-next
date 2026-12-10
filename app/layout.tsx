@@ -7,7 +7,7 @@ import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import JsonLd from '../components/JsonLd'
 
-// Brand fonts (ALS brand pack): Jost for body/UI, URW Bookman for headings
+// Brand font (ALS brand pack): Jost for headings, body and UI
 const jost = localFont({
   src: [
     { path: './fonts/Jost-300-Light.ttf', weight: '300', style: 'normal' },
@@ -18,17 +18,6 @@ const jost = localFont({
     { path: './fonts/Jost-700-BoldItalic.ttf', weight: '700', style: 'italic' },
   ],
   variable: '--font-jost',
-  display: 'swap',
-})
-
-const bookman = localFont({
-  src: [
-    { path: './fonts/URWBookman-Light.ttf', weight: '300', style: 'normal' },
-    { path: './fonts/URWBookman-LightItalic.ttf', weight: '300', style: 'italic' },
-    { path: './fonts/URWBookman-Demi.ttf', weight: '600', style: 'normal' },
-    { path: './fonts/URWBookman-DemiItalic.ttf', weight: '600', style: 'italic' },
-  ],
-  variable: '--font-bookman',
   display: 'swap',
 })
 
@@ -100,7 +89,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${jost.variable} ${bookman.variable} ${jetbrainsMono.variable}`}>
+    <html lang="en" className={`${jost.variable} ${jetbrainsMono.variable}`}>
       <body suppressHydrationWarning>
         <JsonLd />
         <a

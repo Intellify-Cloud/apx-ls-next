@@ -60,7 +60,7 @@ module.exports = {
       },
       fontFamily: {
         sans: ['var(--font-jost)', 'system-ui', 'sans-serif'],
-        display: ['var(--font-bookman)', 'Bookman Old Style', 'Georgia', 'serif'],
+        display: ['var(--font-jost)', 'system-ui', 'sans-serif'],
         inter: ['var(--font-jost)', 'system-ui', 'sans-serif'],
         manrope: ['var(--font-jost)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-jetbrains-mono)', 'monospace'],

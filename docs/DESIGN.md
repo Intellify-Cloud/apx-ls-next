@@ -66,7 +66,7 @@ Dark backgrounds should use:
 
 Brand fonts, loaded locally with `next/font/local` from `app/fonts/` (see `app/layout.tsx`):
 
-- Headings: `font-display` → URW Bookman (Light 300, Demi 600)
+- Headings: `font-display` → Jost (sans-serif, same family as body; use `font-bold`). URW Bookman is in the brand pack but not used on the site.
 - Body and UI: `font-sans` → Jost (Light 300, Medium 500, Bold 700)
 - `font-inter` and `font-manrope` are legacy aliases that now also map to Jost.
 - Use compact, bold headings.
