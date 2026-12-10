@@ -8,7 +8,7 @@ Lightweight notes for components that need context beyond their source. Copy liv
 | --- | --- | --- |
 | `components/Navbar.tsx` | all pages | Reads `siteContent.navigation` (typed `NavItem[]`). The item with `cta: true` renders as the orange button. |
 | `components/Footer.tsx` | all pages | Quick links also come from `siteContent.navigation`. |
-| `components/sections/HeroSection.tsx` | home | Rotating background images; copy from `siteContent.hero`. |
+| `components/sections/HeroSection.tsx` | home | One static photo (`/assets/hero/2-together.png`) under a navy tint; all-caps headline split per sentence (second line orange), subline, single CTA, scroll cue to `#clients`. Copy from `siteContent.hero`. |
 | `components/sections/PrimaryCTASection.tsx` | end of every page | "Start with a conversation." Copy from `siteContent.primaryCTA`. |
 | `components/sections/ClientsSection.tsx` | Craig Stuart profile | Card-style client carousel. The home page uses the lighter `home/LogoStrip` instead. |
 

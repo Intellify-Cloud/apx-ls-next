@@ -91,7 +91,7 @@ All hero section copy is centralized in `lib/data.ts` under the `hero` key:
 
 ### Home Page Sections (app/page.tsx order)
 Lean home page, one idea per section; detail lives on inner pages.
-1. HeroSection - headline, one line, primary + "See how it works" CTA
+1. HeroSection - one photo under a navy tint, big all-caps two-line headline (second line orange), one line of copy, a single CTA button, scroll cue
 2. home/LogoStrip - "Trusted by teams at" (normalised logos in `public/assets/clients/strip/`)
 3. home/SignsTeaser - the 5 sign titles → `/signs-your-team-needs-coaching`
 4. home/ServicesTeaser - 3 core services → `/services`

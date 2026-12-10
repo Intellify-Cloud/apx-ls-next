@@ -1,90 +1,66 @@
-"use client"
-
-import { useState, useEffect } from 'react'
+import Image from 'next/image'
+import { ArrowRight, ChevronDown } from 'lucide-react'
 import { siteContent } from '../../lib/data'
 
-const heroImages = [
-  '/assets/hero/11.jpg',
-  '/assets/hero/12.jpg',
-  '/assets/hero/13.jpg',
-  '/assets/hero/5.jpg',
-  '/assets/hero/7.jpg',
-]
-
+// Landing hero: one photo under a navy tint, a big all-caps headline,
+// one line of copy, one call to action, and a scroll cue.
 export default function HeroSection() {
   const { hero } = siteContent
-  const [currentIndex, setCurrentIndex] = useState(0)
-  const [fadeToBlack, setFadeToBlack] = useState(false)
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setFadeToBlack(true)
-      setTimeout(() => {
-        setCurrentIndex((prev) => (prev + 1) % heroImages.length)
-        setFadeToBlack(false)
-      }, 1500)
-    }, 5000)
-
-    return () => clearInterval(interval)
-  }, [])
+  // "Lead with Clarity. Lead with Confidence." -> one sentence per line,
+  // second line in brand orange.
+  const [lineOne, ...rest] = hero.headline.split(/(?<=\.)\s+/)
+  const lineTwo = rest.join(' ')
 
   return (
-    <section className="relative h-[95vh] flex items-center justify-center overflow-hidden bg-[#0c2a49]">
-      <div className="absolute inset-0">
-        {heroImages.map((img, index) => (
-          <div
-            key={img}
-            className="absolute inset-0 transition-opacity duration-[1500ms] ease-in-out"
-            style={{ opacity: index === currentIndex ? 1 : 0 }}
-          >
-            <img
-              src={img}
-              alt="Executive coaching and leadership development background"
-              className="w-full h-full object-cover"
-              loading={index === 0 ? 'eager' : 'lazy'}
-            />
-            <div
-              className="absolute inset-0 bg-black transition-opacity duration-[1500ms] ease-in-out"
-              style={{ opacity: fadeToBlack ? 1 : 0 }}
-            />
-          </div>
-        ))}
-      </div>
-
-      <div className="absolute inset-0" style={{ background: 'linear-gradient(135deg, rgba(12,42,73,0.4) 0%, rgba(26,64,104,0.4) 50%, rgba(12,42,73,0.4) 100%)' }} />
-
-      <div
-        className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] md:w-[600px] md:h-[600px] rounded-full pointer-events-none"
-        style={{ background: 'radial-gradient(ellipse, rgba(247,141,30,0.06) 0%, transparent 70%)', filter: 'blur(40px)' }}
-        aria-hidden="true"
+    <section className="relative min-h-[640px] h-[100svh] flex items-center justify-center overflow-hidden bg-[#0c2a49]">
+      <Image
+        src="/assets/hero/2-together.png"
+        alt=""
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-[60%_center]"
       />
 
-      <div className="relative z-10 text-center px-6 max-w-[850px] mx-auto">
+      {/* Navy tint, a warm glow top right, and a fade into the next section */}
+      <div className="absolute inset-0 bg-[#0c2a49]/75" aria-hidden="true" />
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{ background: 'radial-gradient(ellipse at 85% 10%, rgba(247,141,30,0.18) 0%, transparent 55%)' }}
+        aria-hidden="true"
+      />
+      <div className="absolute bottom-0 inset-x-0 h-40 bg-gradient-to-b from-transparent to-[#0c2a49]" aria-hidden="true" />
 
-        <h1 className="font-display font-black text-[42px] leading-[44px] sm:text-[52px] sm:leading-[54px] lg:text-[63px] lg:leading-[63px] text-white uppercase mb-6 break-words">
-          {hero.headline}
+      <div className="relative z-10 w-full max-w-[1280px] mx-auto px-6 pt-20 text-center">
+        <h1 className="font-display font-bold uppercase text-white text-[44px] sm:text-[64px] lg:text-[72px] xl:text-[92px] leading-[0.95] tracking-[-0.015em] mb-8">
+          <span className="block">{lineOne}</span>
+          {lineTwo && <span className="block text-secondary">{lineTwo}</span>}
         </h1>
-        <p className="text-[21px] font-[300] leading-[28px] text-white/90 mb-10 max-w-[850px] mx-auto">
+
+        <p className="text-[18px] sm:text-[21px] font-light leading-[1.5] text-white/85 max-w-[640px] mx-auto mb-12">
           {hero.subline}
         </p>
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a
-            href={hero.ctaLink}
-            className="inline-flex items-center px-7 py-3.5 bg-[#f78d1e] text-[#0c2a49] text-[16px] leading-[24px] font-semibold rounded-[12px] transition-all duration-200 hover:bg-[#e07b12] hover:shadow-amber-btn active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f78d1e]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c2a49] relative z-10"
-          >
-            {hero.ctaText}
-          </a>
-          <a
-            href={hero.secondaryCtaLink}
-            className="inline-flex items-center px-7 py-3.5 border border-white/40 text-white text-[16px] leading-[24px] font-semibold rounded-[12px] transition-colors duration-200 hover:border-[#f78d1e] hover:text-[#f78d1e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f78d1e]/50"
-          >
-            {hero.secondaryCtaText}
-          </a>
-        </div>
+
+        <a
+          href={hero.ctaLink}
+          className="group inline-flex items-center gap-3 px-6 sm:px-9 py-4 sm:py-5 rounded-md bg-secondary text-[#0c2a49] text-[13px] sm:text-[16px] font-bold uppercase tracking-[0.05em] sm:tracking-[0.08em] whitespace-nowrap shadow-amber-btn transition-all duration-200 hover:bg-secondary-container active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary/60 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c2a49]"
+        >
+          {hero.ctaText}
+          <ArrowRight className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
+        </a>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-[128px] pointer-events-none" style={{ background: 'linear-gradient(to bottom, transparent, #0c2a49)' }} aria-hidden="true" />
+      <a
+        href="#clients"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center gap-2 text-white/60 hover:text-white transition-colors"
+        aria-label="Scroll to the next section"
+      >
+        <span className="text-[11px] font-medium uppercase tracking-[0.2em]">Scroll</span>
+        <span className="flex items-start justify-center w-6 h-10 rounded-full border-2 border-current pt-1.5">
+          <ChevronDown className="w-3.5 h-3.5 animate-bounce-subtle" aria-hidden="true" />
+        </span>
+      </a>
     </section>
   )
 }
-
