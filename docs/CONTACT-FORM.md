@@ -19,8 +19,6 @@ Resend (sends as website@intellify.co.za)
 craig@apexleadership.co.za  (plus a hidden BCC copy to Intellify)
 ```
 
-> **Testing phase:** for now the API sends Apex enquiries only to Intellify's inbox, not to Craig. To go live, set `to = ["craig@apexleadership.co.za"]` and add Intellify's address as `bcc` in the API's `wrangler.toml` and redeploy.
-
 - The website holds no secrets. It only knows the API URL and its site ID.
 - The recipient, BCC, sender and allowed origins live in the `[vars.SITES."apexleadership.co.za"]` block of the API's `wrangler.toml`.
 - The visitor's email is the Reply-To, so Craig can just press Reply.
