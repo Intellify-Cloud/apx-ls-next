@@ -1,0 +1,82 @@
+# Contact form
+
+How the form on `/contact` gets an email to Craig, and how to change, test or fix it.
+
+The form uses the same **Intellify Contact API** as The Bond Studio. For the general walkthrough see [20261212-resend-walkthrough.md](20261212-resend-walkthrough.md). For accounts, DNS and security see the `intellify-contact-api` repo.
+
+## How it works
+
+```text
+Visitor on /contact
+      |  POST JSON (HTTPS)
+      v
+Intellify Contact API (Cloudflare Worker)
+  https://intellify-contact-api.intellify.workers.dev/api/contact
+      |  Resend API (key held as a Worker secret)
+      v
+Resend (sends as website@intellify.co.za)
+      v
+craig@apexleadership.co.za  (plus a hidden BCC copy to Intellify)
+```
+
+> **Testing phase:** for now the API sends Apex enquiries only to Intellify (`oosthuizenp@gmail.com`), not to Craig. To go live, set `to = ["craig@apexleadership.co.za"]` and `bcc = ["oosthuizenp@gmail.com"]` in the API's `wrangler.toml` and redeploy.
+
+- The website holds no secrets. It only knows the API URL and its site ID.
+- The recipient, BCC, sender and allowed origins live in the `[vars.SITES."apexleadership.co.za"]` block of the API's `wrangler.toml`.
+- The visitor's email is the Reply-To, so Craig can just press Reply.
+
+## Files
+
+| File | Role |
+|---|---|
+| [lib/data.ts](../lib/data.ts) | `contactPage.contactApiUrl` and `contactPage.contactSiteId` |
+| [app/contact/page.tsx](../app/contact/page.tsx) | The form, the submit logic, and the success and error states |
+
+`components/sections/ContactFormSection.tsx` is not used anywhere and does not send.
+
+## What gets sent
+
+| Form field | Sent as |
+|---|---|
+| Your Name | `name` (max 100) |
+| Your Email | `email` (max 254) |
+| Subject | First line of `message`: `Subject: <text>` |
+| Message | Rest of `message` (max 5000 in total) |
+| `company` (hidden spam trap) | Never sent. If it has a value, the form shows success and sends nothing |
+
+## What the visitor sees
+
+1. **Sending:** the button reads "Sending..." and is disabled.
+2. **Success (2xx):** the form is replaced by "Thank you *first name*, your message is with us".
+3. **Failure (anything else, a network error or a CORS block):** a red message asks them to try again or email Craig. What they typed stays in the form.
+
+## Allowed origins
+
+The API only accepts posts from:
+
+- `https://apexleadership.co.za`
+- `https://www.apexleadership.co.za`
+- `https://apex-leadership-next.vercel.app`
+
+Vercel preview URLs and `localhost` get a 403, so the form shows the error message there. To test locally, temporarily add `http://localhost:3001` to `origins`, deploy the API, and remove it again afterwards.
+
+If the site moves to another domain, add it to `origins` and redeploy the API from the `intellify-contact-api` repo with `npm run deploy`.
+
+## Testing
+
+```sh
+U=https://intellify-contact-api.intellify.workers.dev/api/contact
+
+# Preflight: expect 204
+curl --ssl-no-revoke -s -o /dev/null -w "%{http_code}\n" \
+  -X OPTIONS -H "Origin: https://apex-leadership-next.vercel.app" $U
+
+# Invalid email: expect 400, no email sent
+curl --ssl-no-revoke -s -X POST -H "Origin: https://apex-leadership-next.vercel.app" \
+  -H "Content-Type: application/json" \
+  -d '{"site":"apexleadership.co.za","name":"x","email":"bad","message":"hi"}' $U
+```
+
+For a test from start to finish, submit the live form with a message starting with **TEST**. Once the form is live it goes to Craig, so warn him first or check the BCC copy.
+
+For troubleshooting by status code (403, 400, 429, 500), see section 8 of the walkthrough.

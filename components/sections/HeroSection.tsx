@@ -15,12 +15,12 @@ export default function HeroSection() {
   return (
     <section className="relative min-h-[640px] h-[100svh] flex items-center justify-center overflow-hidden bg-[#0c2a49]">
       <Image
-        src="/assets/hero/2-together.png"
+        src="/assets/hero/hero-mountain-right.png"
         alt=""
         fill
         priority
         sizes="100vw"
-        className="object-cover object-[60%_center]"
+        className="object-cover object-[75%_center]"
       />
 
       {/* Navy tint, a warm glow top right, and a fade into the next section */}

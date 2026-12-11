@@ -528,6 +528,11 @@ subtitle: "Real leaders. Real change.",
        { url: "https://wa.me/27733167105", platform: "whatsapp" },
      ],
      formTitle: "Send us a Message",
+     // Intellify Contact API (Cloudflare Worker -> Resend). The site ID must
+     // exactly match the [vars.SITES."apexleadership.co.za"] block in the
+     // intellify-contact-api wrangler.toml. See docs/CONTACT-FORM.md.
+     contactApiUrl: "https://intellify-contact-api.intellify.workers.dev/api/contact",
+     contactSiteId: "apexleadership.co.za",
      labels: {
        name: "Your Name",
        email: "Your Email",

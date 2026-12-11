@@ -9,13 +9,47 @@ export default function ContactPage() {
     name: '',
     email: '',
     subject: '',
-    message: ''
+    message: '',
+    company: '', // hidden spam trap: people never see it, bots fill it in
   })
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
+  const [sentName, setSentName] = useState('')
 
-  const handleSubmit = (e: React.FormEvent) => {
+  // Posts to the Intellify Contact API, which emails Craig via Resend.
+  // The API ignores unknown fields, so the subject is folded into the message.
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    alert('Thank you for your message! We will get back to you soon.')
-    setFormData({ name: '', email: '', subject: '', message: '' })
+    if (status === 'sending') return
+
+    const firstName = formData.name.trim().split(/\s+/)[0]
+
+    // Spam trap filled in: pretend it worked and send nothing.
+    if (formData.company) {
+      setSentName(firstName)
+      setStatus('sent')
+      return
+    }
+
+    setStatus('sending')
+    try {
+      const res = await fetch(contactPage.contactApiUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          site: contactPage.contactSiteId,
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          message: `Subject: ${formData.subject.trim()}\n\n${formData.message.trim()}`,
+        }),
+      })
+      if (!res.ok) throw new Error(`Contact API returned ${res.status}`)
+      setSentName(firstName)
+      setStatus('sent')
+      setFormData({ name: '', email: '', subject: '', message: '', company: '' })
+    } catch {
+      // Keep what they typed so they can try again.
+      setStatus('error')
+    }
   }
 
   const inputStyle = {
@@ -167,7 +201,36 @@ export default function ContactPage() {
                  {contactPage.formTitle}
                </h2>
 
+              {status === 'sent' ? (
+                <div className="text-center py-8" role="status">
+                  <div className="w-14 h-14 mx-auto mb-5 rounded-full bg-[#f78d1e]/15 flex items-center justify-center text-[#f78d1e]">
+                    <svg className="w-7 h-7" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24" aria-hidden="true">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                    </svg>
+                  </div>
+                  <p className="font-display text-2xl font-bold text-white mb-3">
+                    Thank you{sentName ? ` ${sentName}` : ''}, your message is with us.
+                  </p>
+                  <p className="text-zinc-400 leading-relaxed max-w-sm mx-auto">
+                    We&apos;ll come back to you shortly to set up a free 30-minute discovery call.
+                  </p>
+                </div>
+              ) : (
               <form className="space-y-5" onSubmit={handleSubmit}>
+                {/* Spam trap: hidden from people and screen readers */}
+                <div className="absolute -left-[9999px] w-px h-px overflow-hidden" aria-hidden="true">
+                  <label htmlFor="company">Company</label>
+                  <input
+                    type="text"
+                    id="company"
+                    name="company"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={formData.company}
+                    onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+                  />
+                </div>
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label htmlFor="name" className="block font-mono text-xs text-zinc-500 tracking-widest uppercase mb-2">
@@ -176,6 +239,7 @@ export default function ContactPage() {
                     <input
                       type="text"
                       id="name"
+                      maxLength={100}
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -193,6 +257,7 @@ export default function ContactPage() {
                     <input
                       type="email"
                       id="email"
+                      maxLength={254}
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -212,6 +277,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     id="subject"
+                    maxLength={150}
                     required
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
@@ -229,6 +295,7 @@ export default function ContactPage() {
                   </label>
                   <textarea
                     id="message"
+                    maxLength={4800}
                     required
                     rows={6}
                     value={formData.message}
@@ -241,13 +308,25 @@ export default function ContactPage() {
                   />
                 </div>
 
+                {status === 'error' && (
+                  <p className="text-sm text-red-300 bg-red-500/10 border border-red-400/30 rounded-lg px-4 py-3" role="alert">
+                    Sorry, your message could not be sent. Please try again, or email us at{' '}
+                    <a href={`mailto:${contactPage.contactInfo.email.value}`} className="underline hover:text-white">
+                      {contactPage.contactInfo.email.value}
+                    </a>
+                    .
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="w-full h-11 bg-[#f78d1e] text-[#081f37] text-[16px] leading-[24px] font-semibold rounded-lg transition-all duration-200 hover:bg-[#e07b12] hover:shadow-amber-btn active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f78d1e] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0e2f51] relative z-10"
+                  disabled={status === 'sending'}
+                  className="w-full h-11 bg-[#f78d1e] text-[#081f37] text-[16px] leading-[24px] font-semibold rounded-lg transition-all duration-200 hover:bg-[#e07b12] hover:shadow-amber-btn active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f78d1e] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0e2f51] relative z-10 disabled:opacity-60 disabled:cursor-wait"
                 >
-                  {contactPage.labels.submitButton}
+                  {status === 'sending' ? 'Sending...' : contactPage.labels.submitButton}
                 </button>
               </form>
+              )}
             </div>
           </div>
         </div>
