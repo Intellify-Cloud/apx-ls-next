@@ -12,7 +12,7 @@
 - Section heading: "A Journey of Authentic Leadership"
 
 ### `components/sections/CoachHero.tsx`
-**LOCKED.** Do not modify without asking. (Last approved change 2026-12-10: "Back to coaches" link, long titles wrap after "/", brand colours.)
+**LOCKED.** Do not modify without asking. (Approved changes: 2026-12-10 "Back to coaches" link, long titles wrap after "/", brand colours; 2026-12-11 height grows with content on mobile so the photo card is not cut off.)
 
 ---
 
