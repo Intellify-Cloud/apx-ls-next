@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Mail, Phone } from 'lucide-react'
+import { ArrowLeft, Mail, Phone } from 'lucide-react'
 
 interface CoachCTAProps {
   coachId: string
@@ -39,6 +39,16 @@ export default function CoachCTA({
         >
           Schedule a Consultation
         </Link>
+
+        <div className="mt-14">
+          <Link
+            href="/coaches"
+            className="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.15em] text-on-surface-variant/70 hover:text-secondary transition-colors focus-visible:outline-none focus-visible:text-secondary"
+          >
+            <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+            Back to coaches
+          </Link>
+        </div>
       </div>
     </section>
   )

@@ -27,12 +27,12 @@ export default function CoachHero({
 
   return (
     <section className="relative md:h-screen md:min-h-[720px] flex items-center justify-center md:pt-20 overflow-hidden bg-[#f8f8f6]">
-      <div className="relative md:absolute md:inset-0 w-full max-w-[1280px] mx-auto px-4 md:px-6 lg:px-12 pt-28 pb-16 md:pt-20 md:pb-0">
+      <div className="relative md:absolute md:inset-0 w-full max-w-[1280px] mx-auto px-4 md:px-6 lg:px-12 pt-36 pb-16 md:pt-20 md:pb-0">
          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 lg:gap-16 items-center md:h-full">
            <div className="min-w-0 flex flex-col justify-center items-center md:items-start text-center md:text-left px-4 md:px-0 pb-8 md:pb-0">
              <Link
                href="/coaches"
-               className="inline-flex items-center gap-2 mb-6 text-[12px] font-semibold uppercase tracking-[0.15em] text-[#0c2a49]/60 hover:text-[#f78d1e] transition-colors focus-visible:outline-none focus-visible:text-[#f78d1e]"
+               className="inline-flex items-center gap-2 mb-8 md:mb-6 text-[12px] font-semibold uppercase tracking-[0.15em] text-[#0c2a49]/60 hover:text-[#f78d1e] transition-colors focus-visible:outline-none focus-visible:text-[#f78d1e]"
              >
                <ArrowLeft className="w-4 h-4" aria-hidden="true" />
                Back to coaches
