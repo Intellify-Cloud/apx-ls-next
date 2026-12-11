@@ -2,7 +2,7 @@
 
 How the form on `/contact` gets an email to Craig, and how to change, test or fix it.
 
-The form uses the same **Intellify Contact API** as The Bond Studio. For the general walkthrough see [20261212-resend-walkthrough.md](20261212-resend-walkthrough.md). For accounts, DNS and security see the `intellify-contact-api` repo.
+The form uses the shared **Intellify Contact API**. For the full walkthrough, accounts, DNS and security, see the docs in the private `intellify-contact-api` repo.
 
 ## How it works
 
@@ -19,11 +19,12 @@ Resend (sends as website@intellify.co.za)
 craig@apexleadership.co.za  (plus a hidden BCC copy to Intellify)
 ```
 
-> **Testing phase:** for now the API sends Apex enquiries only to Intellify (`oosthuizenp@gmail.com`), not to Craig. To go live, set `to = ["craig@apexleadership.co.za"]` and `bcc = ["oosthuizenp@gmail.com"]` in the API's `wrangler.toml` and redeploy.
+> **Testing phase:** for now the API sends Apex enquiries only to Intellify's inbox, not to Craig. To go live, set `to = ["craig@apexleadership.co.za"]` and add Intellify's address as `bcc` in the API's `wrangler.toml` and redeploy.
 
 - The website holds no secrets. It only knows the API URL and its site ID.
 - The recipient, BCC, sender and allowed origins live in the `[vars.SITES."apexleadership.co.za"]` block of the API's `wrangler.toml`.
 - The visitor's email is the Reply-To, so Craig can just press Reply.
+- The email layout (navy header, details, message, "Reply to <name>" button) is built in `src/resend.ts` in the API repo. Its name and colour come from `name` and `accent` in the same `wrangler.toml` block.
 
 ## Files
 
@@ -79,4 +80,11 @@ curl --ssl-no-revoke -s -X POST -H "Origin: https://apex-leadership-next.vercel.
 
 For a test from start to finish, submit the live form with a message starting with **TEST**. Once the form is live it goes to Craig, so warn him first or check the BCC copy.
 
-For troubleshooting by status code (403, 400, 429, 500), see section 8 of the walkthrough.
+| Status | Meaning |
+|---|---|
+| 403 | The page's origin isn't in `origins`, or the site ID doesn't match `wrangler.toml` |
+| 400 | A field failed validation |
+| 429 | More than 5 sends a minute from one IP |
+| 500 | Resend rejected the email. Run `npx wrangler tail` in the API repo |
+
+If the API says 200 but no email arrives, check spam, then **Resend dashboard → Emails**.
